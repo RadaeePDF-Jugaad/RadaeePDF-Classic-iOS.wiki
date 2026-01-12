@@ -9,18 +9,18 @@ class RDPDFDocFont
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} `[`PDF_DOC_FONT`](#PDFIOS_8h_1aba9d417895f9cd4ad2373d5c50ed9b3e)` `[`handle`](RDPDFDocFont.md#interfaceRDPDFDocFont_1ab28e40f30de6bbbd2aeeb4f80890832e) | 
-`public virtual id `[`init:doc:`](RDPDFDocFont.md#interfaceRDPDFDocFont_1ac972013f180a0fae35ec76b49dd587fc)`(`[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)`,`[`PDF_DOC_FONT`](#PDFIOS_8h_1aba9d417895f9cd4ad2373d5c50ed9b3e)` handle)` | create an Font object.
+`{property} ``PDF_DOC_FONT`` `[`handle`](RDPDFDocFont.md#interfaceRDPDFDocFont_1ab28e40f30de6bbbd2aeeb4f80890832e) | 
+`public virtual id `[`init:doc:`](RDPDFDocFont.md#interfaceRDPDFDocFont_1ac972013f180a0fae35ec76b49dd587fc)`(``PDF_DOC``,``PDF_DOC_FONT`` handle)` | create an Font object.
 `public virtual float `[`ascent`](RDPDFDocFont.md#interfaceRDPDFDocFont_1aa3b9af3e7851e5b73a1220b9dc188c3f)`()` | get font ascent
 `public virtual float `[`descent`](RDPDFDocFont.md#interfaceRDPDFDocFont_1abd7c79a036a2ebdc974799c23f7c27c9)`()` | get font descent
-`protected `[`PDF_DOC_FONT`](#PDFIOS_8h_1aba9d417895f9cd4ad2373d5c50ed9b3e)` `[`m_handle`](RDPDFDocFont.md#interfaceRDPDFDocFont_1a0824e1344a4e8890834f9134d3154686) | 
-`protected `[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)` `[`m_doc`](RDPDFDocFont.md#interfaceRDPDFDocFont_1a89cb29ab1a3cf1684b416ae50cc35b51) | 
+`protected ``PDF_DOC_FONT`` `[`m_handle`](RDPDFDocFont.md#interfaceRDPDFDocFont_1a0824e1344a4e8890834f9134d3154686) | 
+`protected ``PDF_DOC`` `[`m_doc`](RDPDFDocFont.md#interfaceRDPDFDocFont_1a89cb29ab1a3cf1684b416ae50cc35b51) | 
 
 ## Members
 
-#### `{property} `[`PDF_DOC_FONT`](#PDFIOS_8h_1aba9d417895f9cd4ad2373d5c50ed9b3e)` `[`handle`](RDPDFDocFont.md#interfaceRDPDFDocFont_1ab28e40f30de6bbbd2aeeb4f80890832e) {#interfaceRDPDFDocFont_1ab28e40f30de6bbbd2aeeb4f80890832e}
+#### `{property} ``PDF_DOC_FONT`` `[`handle`](RDPDFDocFont.md#interfaceRDPDFDocFont_1ab28e40f30de6bbbd2aeeb4f80890832e) {#interfaceRDPDFDocFont_1ab28e40f30de6bbbd2aeeb4f80890832e}
 
-#### `public virtual id `[`init:doc:`](RDPDFDocFont.md#interfaceRDPDFDocFont_1ac972013f180a0fae35ec76b49dd587fc)`(`[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)`,`[`PDF_DOC_FONT`](#PDFIOS_8h_1aba9d417895f9cd4ad2373d5c50ed9b3e)` handle)` {#interfaceRDPDFDocFont_1ac972013f180a0fae35ec76b49dd587fc}
+#### `public virtual id `[`init:doc:`](RDPDFDocFont.md#interfaceRDPDFDocFont_1ac972013f180a0fae35ec76b49dd587fc)`(``PDF_DOC``,``PDF_DOC_FONT`` handle)` {#interfaceRDPDFDocFont_1ac972013f180a0fae35ec76b49dd587fc}
 
 create an Font object.
 
@@ -45,7 +45,7 @@ get font descent
 #### Returns
 descent based in 1, for example: -0.12f
 
-#### `protected `[`PDF_DOC_FONT`](#PDFIOS_8h_1aba9d417895f9cd4ad2373d5c50ed9b3e)` `[`m_handle`](RDPDFDocFont.md#interfaceRDPDFDocFont_1a0824e1344a4e8890834f9134d3154686) {#interfaceRDPDFDocFont_1a0824e1344a4e8890834f9134d3154686}
+#### `protected ``PDF_DOC_FONT`` `[`m_handle`](RDPDFDocFont.md#interfaceRDPDFDocFont_1a0824e1344a4e8890834f9134d3154686) {#interfaceRDPDFDocFont_1a0824e1344a4e8890834f9134d3154686}
 
-#### `protected `[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)` `[`m_doc`](RDPDFDocFont.md#interfaceRDPDFDocFont_1a89cb29ab1a3cf1684b416ae50cc35b51) {#interfaceRDPDFDocFont_1a89cb29ab1a3cf1684b416ae50cc35b51}
+#### `protected ``PDF_DOC`` `[`m_doc`](RDPDFDocFont.md#interfaceRDPDFDocFont_1a89cb29ab1a3cf1684b416ae50cc35b51) {#interfaceRDPDFDocFont_1a89cb29ab1a3cf1684b416ae50cc35b51}
 

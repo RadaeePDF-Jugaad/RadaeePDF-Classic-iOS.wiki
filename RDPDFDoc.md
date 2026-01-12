@@ -9,25 +9,25 @@ class RDPDFDoc
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} `[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)` `[`handle`](RDPDFDoc.md#interfaceRDPDFDoc_1a88e6033c3973113d73781cd34faf191a) | 
+`{property} ``PDF_DOC`` `[`handle`](RDPDFDoc.md#interfaceRDPDFDoc_1a88e6033c3973113d73781cd34faf191a) | 
 `public virtual int `[`open:path:`](RDPDFDoc.md#interfaceRDPDFDoc_1ade2ea87020a263a55d985ae83cbaf905)`(NSString *,NSString * password)` | open document.
 `public virtual int `[`openMem:data:data_size:`](RDPDFDoc.md#interfaceRDPDFDoc_1a05f7c93fe06757cfe349dde1bdcb7627)`(void *,int,NSString * password)` | open document in memory.
-`public virtual int `[`openStream:stream:`](RDPDFDoc.md#interfaceRDPDFDoc_1adee25f438a802042bebd3aab162970d8)`(id< `[`PDFStream`](#protocolPDFStream-p)` >,NSString * password)` | open document from stream.
+`public virtual int `[`openStream:stream:`](RDPDFDoc.md#interfaceRDPDFDoc_1adee25f438a802042bebd3aab162970d8)`(id< ``PDFStream`` >,NSString * password)` | open document from stream.
 `public virtual int `[`openWithCert:path:cert_file:`](RDPDFDoc.md#interfaceRDPDFDoc_1ad8a6d418cea5e3971d075970f87a7317)`(NSString *,NSString *,NSString * password)` | open PDF and decrypt PDF using public-key.
 `public virtual int `[`openMemWithCert:data:data_size:cert_file:`](RDPDFDoc.md#interfaceRDPDFDoc_1a1228890a0274701f96df373479d33e47)`(void *,int,NSString *,NSString * password)` | open document from memory and decrypt PDF using public-key.
-`public virtual int `[`openStreamWithCert:stream:cert_file:`](RDPDFDoc.md#interfaceRDPDFDoc_1a9c575391b70822d1dd480985c5de8cbc)`(id< `[`PDFStream`](#protocolPDFStream-p)` >,NSString *,NSString * password)` | open document from stream and decrypt PDF using public-key.
+`public virtual int `[`openStreamWithCert:stream:cert_file:`](RDPDFDoc.md#interfaceRDPDFDoc_1a9c575391b70822d1dd480985c5de8cbc)`(id< ``PDFStream`` >,NSString *,NSString * password)` | open document from stream and decrypt PDF using public-key.
 `public virtual int `[`getLinearizedStatus`](RDPDFDoc.md#interfaceRDPDFDoc_1a00b0594191d0a027d924c5b13fb8ef02)`()` | get linearizied status.
 `public virtual int `[`create:`](RDPDFDoc.md#interfaceRDPDFDoc_1a364fe4da284bbb1fe96a791bdec39b56)`(NSString * path)` | create a empty PDF document
-`public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceGetRef`](RDPDFDoc.md#interfaceRDPDFDoc_1af6d04e13c0e551031421d4979402867b)`()` | advanced function to get reference of catalog object(root object of PDF).
+`public virtual ``PDF_OBJ_REF`` `[`advanceGetRef`](RDPDFDoc.md#interfaceRDPDFDoc_1af6d04e13c0e551031421d4979402867b)`()` | advanced function to get reference of catalog object(root object of PDF).
 `public virtual void `[`advanceReload`](RDPDFDoc.md#interfaceRDPDFDoc_1a5591210b350fa8d29b7258a2bdd0624b)`()` | advanced function to reload document objects.
-`public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceNewFlateStream:source:`](RDPDFDoc.md#interfaceRDPDFDoc_1a0bb1293175d3eeb8a278bb61db3b20e7)`(const unsigned char *,int len)` | advanced function to create a stream using zflate compression(zlib).
-`public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceNewRawStream:source:`](RDPDFDoc.md#interfaceRDPDFDoc_1a7807f27a5a25ce9fd816c5d3ca32dce2)`(const unsigned char *,int len)` | advanced function to create a stream using raw data.
-`public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceNewIndirectObj`](RDPDFDoc.md#interfaceRDPDFDoc_1aa7ac492b4735651e6825c0d4a10e8f56)`()` | advanced function to create an empty indirect object to edit.
-`public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceNewIndirectObjAndCopy:`](RDPDFDoc.md#interfaceRDPDFDoc_1ae7fed90c494232b887c38cf742d4aba7)`(`[`RDPDFObj`](RDPDFObj.md)` * obj)` | advanced function to create an indirect object, and then copy source object to this indirect object.
-`public virtual `[`RDPDFObj`](RDPDFObj.md)` * `[`advanceGetObj:`](RDPDFDoc.md#interfaceRDPDFDoc_1a4cededbafa0b37e028a51f5a84afc39a)`(`[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` ref)` | advanced function to get object from Document to edit.
+`public virtual ``PDF_OBJ_REF`` `[`advanceNewFlateStream:source:`](RDPDFDoc.md#interfaceRDPDFDoc_1a0bb1293175d3eeb8a278bb61db3b20e7)`(const unsigned char *,int len)` | advanced function to create a stream using zflate compression(zlib).
+`public virtual ``PDF_OBJ_REF`` `[`advanceNewRawStream:source:`](RDPDFDoc.md#interfaceRDPDFDoc_1a7807f27a5a25ce9fd816c5d3ca32dce2)`(const unsigned char *,int len)` | advanced function to create a stream using raw data.
+`public virtual ``PDF_OBJ_REF`` `[`advanceNewIndirectObj`](RDPDFDoc.md#interfaceRDPDFDoc_1aa7ac492b4735651e6825c0d4a10e8f56)`()` | advanced function to create an empty indirect object to edit.
+`public virtual ``PDF_OBJ_REF`` `[`advanceNewIndirectObjAndCopy:`](RDPDFDoc.md#interfaceRDPDFDoc_1ae7fed90c494232b887c38cf742d4aba7)`(`[`RDPDFObj`](RDPDFObj.md)` * obj)` | advanced function to create an indirect object, and then copy source object to this indirect object.
+`public virtual `[`RDPDFObj`](RDPDFObj.md)` * `[`advanceGetObj:`](RDPDFDoc.md#interfaceRDPDFDoc_1a4cededbafa0b37e028a51f5a84afc39a)`(``PDF_OBJ_REF`` ref)` | advanced function to get object from Document to edit.
 `public virtual bool `[`setCache:`](RDPDFDoc.md#interfaceRDPDFDoc_1af2685a6bf37a5fda4fdf9433e288db10)`(NSString * path)` | set cache file to PDF.
 `public virtual bool `[`setPageRotate:pageno:`](RDPDFDoc.md#interfaceRDPDFDoc_1a580567efffa04da6bede9e81c683bd85)`(int,int degree)` | set page rotate.
-`public virtual bool `[`runJS:js:`](RDPDFDoc.md#interfaceRDPDFDoc_1ab2bb3a72afb64df853e2bdc9791c0650)`(NSString *,id< `[`PDFJSDelegate`](#protocolPDFJSDelegate-p)` > del)` | run javascript, NOTICE:considering some complex js, this method is not thread-safe.
+`public virtual bool `[`runJS:js:`](RDPDFDoc.md#interfaceRDPDFDoc_1ab2bb3a72afb64df853e2bdc9791c0650)`(NSString *,id< ``PDFJSDelegate`` > del)` | run javascript, NOTICE:considering some complex js, this method is not thread-safe.
 `public virtual int `[`verifySign:`](RDPDFDoc.md#interfaceRDPDFDoc_1a483e3777f2c67ac560a78794dcad0482)`(`[`RDPDFSign`](RDPDFSign.md)` * sign)` | verify the signature a premium license is required for this method.
 `public virtual bool `[`canSave`](RDPDFDoc.md#interfaceRDPDFDoc_1ab67977afb0f89e391463deeb6d3b2097)`()` | check if document can be modified or saved.
 `public virtual bool `[`isEncrypted`](RDPDFDoc.md#interfaceRDPDFDoc_1a8f9949a1105d58a3deb97481dd0666be)`()` | is document encrypted?
@@ -66,11 +66,11 @@ class RDPDFDoc
 `public virtual `[`RDPDFDocImage`](RDPDFDocImage.md)` * `[`newImage2:img:`](RDPDFDoc.md#interfaceRDPDFDoc_1a96c68f399684e2f041a8ff711d55904b)`(CGImageRef,unsigned int matte)` | create an image from CGImageRef Bitmap object.
 `public virtual `[`RDPDFDocImage`](RDPDFDocImage.md)` * `[`newImageJPEG:`](RDPDFDoc.md#interfaceRDPDFDoc_1a007dfc0d25a8625d6a9eed3eb91a7479)`(NSString * path)` | create an image from JPEG/JPG file.
 `public virtual `[`RDPDFDocImage`](RDPDFDocImage.md)` * `[`newImageJPX:`](RDPDFDoc.md#interfaceRDPDFDoc_1a13eef565ff5211458a28298f45331df1)`(NSString * path)` | create an image from JPX/JPEG 2k file.
-`protected `[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)` `[`m_doc`](RDPDFDoc.md#interfaceRDPDFDoc_1a8738d684647465862ac2081b9be11e91) | 
+`protected ``PDF_DOC`` `[`m_doc`](RDPDFDoc.md#interfaceRDPDFDoc_1a8738d684647465862ac2081b9be11e91) | 
 
 ## Members
 
-#### `{property} `[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)` `[`handle`](RDPDFDoc.md#interfaceRDPDFDoc_1a88e6033c3973113d73781cd34faf191a) {#interfaceRDPDFDoc_1a88e6033c3973113d73781cd34faf191a}
+#### `{property} ``PDF_DOC`` `[`handle`](RDPDFDoc.md#interfaceRDPDFDoc_1a88e6033c3973113d73781cd34faf191a) {#interfaceRDPDFDoc_1a88e6033c3973113d73781cd34faf191a}
 
 #### `public virtual int `[`open:path:`](RDPDFDoc.md#interfaceRDPDFDoc_1ade2ea87020a263a55d985ae83cbaf905)`(NSString *,NSString * password)` {#interfaceRDPDFDoc_1ade2ea87020a263a55d985ae83cbaf905}
 
@@ -100,13 +100,13 @@ first time, SDK try password as user password, and then try password as owner pa
 #### Returns
 error code: 0:succeeded, and continue -1:need input password -2:unknown encryption -3:damaged or invalid format -10:access denied or invalid file path others:unknown error
 
-#### `public virtual int `[`openStream:stream:`](RDPDFDoc.md#interfaceRDPDFDoc_1adee25f438a802042bebd3aab162970d8)`(id< `[`PDFStream`](#protocolPDFStream-p)` >,NSString * password)` {#interfaceRDPDFDoc_1adee25f438a802042bebd3aab162970d8}
+#### `public virtual int `[`openStream:stream:`](RDPDFDoc.md#interfaceRDPDFDoc_1adee25f438a802042bebd3aab162970d8)`(id< ``PDFStream`` >,NSString * password)` {#interfaceRDPDFDoc_1adee25f438a802042bebd3aab162970d8}
 
 open document from stream.
 
 first time, SDK try password as user password, and then try password as owner password. 
 #### Parameters
-* `stream` [PDFStream](#protocolPDFStream-p) object. 
+* `stream` PDFStream object. 
 
 * `password` password or null. 
 
@@ -145,13 +145,13 @@ this feature only enabled on signed feature version. which native libs has bigge
 #### Returns
 error code: 0:succeeded, and continue -1:need input password -2:unknown encryption -3:damaged or invalid format -10:access denied or invalid file path others:unknown error
 
-#### `public virtual int `[`openStreamWithCert:stream:cert_file:`](RDPDFDoc.md#interfaceRDPDFDoc_1a9c575391b70822d1dd480985c5de8cbc)`(id< `[`PDFStream`](#protocolPDFStream-p)` >,NSString *,NSString * password)` {#interfaceRDPDFDoc_1a9c575391b70822d1dd480985c5de8cbc}
+#### `public virtual int `[`openStreamWithCert:stream:cert_file:`](RDPDFDoc.md#interfaceRDPDFDoc_1a9c575391b70822d1dd480985c5de8cbc)`(id< ``PDFStream`` >,NSString *,NSString * password)` {#interfaceRDPDFDoc_1a9c575391b70822d1dd480985c5de8cbc}
 
 open document from stream and decrypt PDF using public-key.
 
 first time, SDK try password as user password, and then try password as owner password. 
 #### Parameters
-* `stream` [PDFStream](#protocolPDFStream-p) object. 
+* `stream` PDFStream object. 
 
 * `password` password or null. 
 
@@ -177,7 +177,7 @@ create a empty PDF document
 #### Returns
 0 or less than 0 means failed, same as Open.
 
-#### `public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceGetRef`](RDPDFDoc.md#interfaceRDPDFDoc_1af6d04e13c0e551031421d4979402867b)`()` {#interfaceRDPDFDoc_1af6d04e13c0e551031421d4979402867b}
+#### `public virtual ``PDF_OBJ_REF`` `[`advanceGetRef`](RDPDFDoc.md#interfaceRDPDFDoc_1af6d04e13c0e551031421d4979402867b)`()` {#interfaceRDPDFDoc_1af6d04e13c0e551031421d4979402867b}
 
 advanced function to get reference of catalog object(root object of PDF).
 
@@ -191,7 +191,7 @@ advanced function to reload document objects.
 
 this method require premium license. all pages object return from RDPDFDoc.Page() shall not available, after this method invoked.
 
-#### `public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceNewFlateStream:source:`](RDPDFDoc.md#interfaceRDPDFDoc_1a0bb1293175d3eeb8a278bb61db3b20e7)`(const unsigned char *,int len)` {#interfaceRDPDFDoc_1a0bb1293175d3eeb8a278bb61db3b20e7}
+#### `public virtual ``PDF_OBJ_REF`` `[`advanceNewFlateStream:source:`](RDPDFDoc.md#interfaceRDPDFDoc_1a0bb1293175d3eeb8a278bb61db3b20e7)`(const unsigned char *,int len)` {#interfaceRDPDFDoc_1a0bb1293175d3eeb8a278bb61db3b20e7}
 
 advanced function to create a stream using zflate compression(zlib).
 
@@ -204,7 +204,7 @@ stream byte contents can't modified, once created. the byte contents shall auto 
 #### Returns
 PDF cross reference to new object, using advanceGetObj to get Object data.
 
-#### `public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceNewRawStream:source:`](RDPDFDoc.md#interfaceRDPDFDoc_1a7807f27a5a25ce9fd816c5d3ca32dce2)`(const unsigned char *,int len)` {#interfaceRDPDFDoc_1a7807f27a5a25ce9fd816c5d3ca32dce2}
+#### `public virtual ``PDF_OBJ_REF`` `[`advanceNewRawStream:source:`](RDPDFDoc.md#interfaceRDPDFDoc_1a7807f27a5a25ce9fd816c5d3ca32dce2)`(const unsigned char *,int len)` {#interfaceRDPDFDoc_1a7807f27a5a25ce9fd816c5d3ca32dce2}
 
 advanced function to create a stream using raw data.
 
@@ -217,7 +217,7 @@ if u pass compressed data to this method, u shall modify dictionary of this stre
 #### Returns
 PDF cross reference to new object, using advanceGetObj to get Object data.
 
-#### `public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceNewIndirectObj`](RDPDFDoc.md#interfaceRDPDFDoc_1aa7ac492b4735651e6825c0d4a10e8f56)`()` {#interfaceRDPDFDoc_1aa7ac492b4735651e6825c0d4a10e8f56}
+#### `public virtual ``PDF_OBJ_REF`` `[`advanceNewIndirectObj`](RDPDFDoc.md#interfaceRDPDFDoc_1aa7ac492b4735651e6825c0d4a10e8f56)`()` {#interfaceRDPDFDoc_1aa7ac492b4735651e6825c0d4a10e8f56}
 
 advanced function to create an empty indirect object to edit.
 
@@ -225,7 +225,7 @@ this method require premium license.
 #### Returns
 PDF cross reference to new object, using advanceGetObj to get Object data.
 
-#### `public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceNewIndirectObjAndCopy:`](RDPDFDoc.md#interfaceRDPDFDoc_1ae7fed90c494232b887c38cf742d4aba7)`(`[`RDPDFObj`](RDPDFObj.md)` * obj)` {#interfaceRDPDFDoc_1ae7fed90c494232b887c38cf742d4aba7}
+#### `public virtual ``PDF_OBJ_REF`` `[`advanceNewIndirectObjAndCopy:`](RDPDFDoc.md#interfaceRDPDFDoc_1ae7fed90c494232b887c38cf742d4aba7)`(`[`RDPDFObj`](RDPDFObj.md)` * obj)` {#interfaceRDPDFDoc_1ae7fed90c494232b887c38cf742d4aba7}
 
 advanced function to create an indirect object, and then copy source object to this indirect object.
 
@@ -236,7 +236,7 @@ this method require premium license.
 #### Returns
 PDF cross reference to new object, using advanceGetObj to get Object data.
 
-#### `public virtual `[`RDPDFObj`](RDPDFObj.md)` * `[`advanceGetObj:`](RDPDFDoc.md#interfaceRDPDFDoc_1a4cededbafa0b37e028a51f5a84afc39a)`(`[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` ref)` {#interfaceRDPDFDoc_1a4cededbafa0b37e028a51f5a84afc39a}
+#### `public virtual `[`RDPDFObj`](RDPDFObj.md)` * `[`advanceGetObj:`](RDPDFDoc.md#interfaceRDPDFDoc_1a4cededbafa0b37e028a51f5a84afc39a)`(``PDF_OBJ_REF`` ref)` {#interfaceRDPDFDoc_1a4cededbafa0b37e028a51f5a84afc39a}
 
 advanced function to get object from Document to edit.
 
@@ -271,7 +271,7 @@ a premium license is required for this method.
 #### Returns
 true or false
 
-#### `public virtual bool `[`runJS:js:`](RDPDFDoc.md#interfaceRDPDFDoc_1ab2bb3a72afb64df853e2bdc9791c0650)`(NSString *,id< `[`PDFJSDelegate`](#protocolPDFJSDelegate-p)` > del)` {#interfaceRDPDFDoc_1ab2bb3a72afb64df853e2bdc9791c0650}
+#### `public virtual bool `[`runJS:js:`](RDPDFDoc.md#interfaceRDPDFDoc_1ab2bb3a72afb64df853e2bdc9791c0650)`(NSString *,id< ``PDFJSDelegate`` > del)` {#interfaceRDPDFDoc_1ab2bb3a72afb64df853e2bdc9791c0650}
 
 run javascript, NOTICE:considering some complex js, this method is not thread-safe.
 
@@ -437,7 +437,7 @@ this function require premium license.
 
 * `opswd` owner password. 
 
-* `perm` permission to set, see PDF reference or [Document_getPermission()](#PDFIOS_8h_1a27d5541c77d9c59400d5bdeab15d2eca). 
+* `perm` permission to set, see PDF reference or Document_getPermission(). 
 
 * `method` reserved. 
 
@@ -681,5 +681,5 @@ a professional or premium license is required for this method.
 #### Returns
 DocImage object or null.
 
-#### `protected `[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)` `[`m_doc`](RDPDFDoc.md#interfaceRDPDFDoc_1a8738d684647465862ac2081b9be11e91) {#interfaceRDPDFDoc_1a8738d684647465862ac2081b9be11e91}
+#### `protected ``PDF_DOC`` `[`m_doc`](RDPDFDoc.md#interfaceRDPDFDoc_1a8738d684647465862ac2081b9be11e91) {#interfaceRDPDFDoc_1a8738d684647465862ac2081b9be11e91}
 

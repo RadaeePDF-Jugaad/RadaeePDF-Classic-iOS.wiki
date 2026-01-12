@@ -9,19 +9,19 @@ class RDPDFPageContent
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} `[`PDF_PAGECONTENT`](#PDFIOS_8h_1a65016d5e9d8accd51c79ff5f3c10bbea)` `[`handle`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a634c80df1d855fcee9d72faff227c73d) | 
+`{property} ``PDF_PAGECONTENT`` `[`handle`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a634c80df1d855fcee9d72faff227c73d) | 
 `public virtual id `[`init`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a063aefe01a049939b56797f64da688b7)`()` | create page content object
 `public virtual void `[`gsSave`](RDPDFPageContent.md#interfaceRDPDFPageContent_1acab29219546cc15c492a2db43e59815b)`()` | save current graphic state
 `public virtual void `[`gsRestore`](RDPDFPageContent.md#interfaceRDPDFPageContent_1ae5be584f3696e811eb9a6f84107983b0)`()` | restore graphic state
-`public virtual void `[`gsSet:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a4064a309f395c5b8e26ef2511bfd4f72)`(`[`PDF_PAGE_GSTATE`](#PDFIOS_8h_1ac134312291cce8f04c3f1557fe69017b)` gs)` | set graphic state, like alpha values.
+`public virtual void `[`gsSet:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a4064a309f395c5b8e26ef2511bfd4f72)`(``PDF_PAGE_GSTATE`` gs)` | set graphic state, like alpha values.
 `public virtual void `[`gsCatMatrix:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1aced1170948a66ab054253215b9796d8f)`(`[`RDPDFMatrix`](RDPDFMatrix.md)` * mat)` | concat current matrix
 `public virtual void `[`textBegin`](RDPDFPageContent.md#interfaceRDPDFPageContent_1ab345686df18c6db7d606362825be2991)`()` | text section begin
 `public virtual void `[`textEnd`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a806faedc21ad9ab32556213a7acc0f1f)`()` | text section end
-`public virtual void `[`drawImage:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a8f27b25d05d3116ba810a70422e6e826)`(`[`PDF_PAGE_IMAGE`](#PDFIOS_8h_1a9968933247f14d1118f3918c60fc5f39)` img)` | draw an image
-`public virtual void `[`drawForm:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a133a7c3033f81e96279e7add2b5bb464)`(`[`PDF_PAGE_FORM`](#PDFIOS_8h_1afa77239988edb4636c10c0e3b7043a6e)` form)` | PDF operator: show form.
+`public virtual void `[`drawImage:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a8f27b25d05d3116ba810a70422e6e826)`(``PDF_PAGE_IMAGE`` img)` | draw an image
+`public virtual void `[`drawForm:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a133a7c3033f81e96279e7add2b5bb464)`(``PDF_PAGE_FORM`` form)` | PDF operator: show form.
 `public virtual void `[`drawText:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a2824a0328f5102f04492d1a7db4f1328)`(NSString * text)` | draw text
 `public virtual int `[`drawText:text:align:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a4fd588d1e04b97dd3f3d9383162aaf42)`(NSString *,int,float width)` | show text with special width
-`public virtual `[`PDF_TEXT_RET`](#PDFObjc_8h_1af313d53c207a6f21070e1e52e8c8f732)` `[`drawText:text:align:width:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a1560051f209763b397b43b84d57b7d6e)`(NSString *,int,float,int max_lines)` | show text with special width and max line count.
+`public virtual ``PDF_TEXT_RET`` `[`drawText:text:align:width:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a1560051f209763b397b43b84d57b7d6e)`(NSString *,int,float,int max_lines)` | show text with special width and max line count.
 `public virtual void `[`strokePath:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a5cea645ac987dd958f955288ac1f27c1)`(`[`RDPDFPath`](RDPDFPath.md)` * path)` | stroke the path
 `public virtual void `[`fillPath:path:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a874fdb3cbe44e937a5397c54f67a5282)`(`[`RDPDFPath`](RDPDFPath.md)` *,bool winding)` | fill the path
 `public virtual void `[`clipPath:path:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a561485326be6ff07408de83a2fd8056b)`(`[`RDPDFPath`](RDPDFPath.md)` *,bool winding)` | set the path to clip
@@ -39,13 +39,13 @@ class RDPDFPageContent
 `public virtual void `[`textSetHScale:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1ad791c9877ce308dd39fa1495df2278e4)`(int scale)` | PDF operator: set horizon scale for chars.
 `public virtual void `[`textNextLine`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a730972d70f718d751542ad66dfe69cf5)`()` | PDF operator: new a text line.
 `public virtual void `[`textMove:x:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1ab21f9a075f5d37fe258a1424018b4f73)`(float,float y)` | PDF operator: move text position relative to previous line.
-`public virtual void `[`textSetFont:font:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a5e0bc88477f2e0a5769b3cd3d169fb0f)`(`[`PDF_PAGE_FONT`](#PDFIOS_8h_1a6b7a0c68465fa16be729a34c59036832)`,float size)` | set text font
+`public virtual void `[`textSetFont:font:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a5e0bc88477f2e0a5769b3cd3d169fb0f)`(``PDF_PAGE_FONT``,float size)` | set text font
 `public virtual void `[`textSetRenderMode:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1afa3d75218c9f7b4fb1dfd691d830e113)`(int mode)` | PDF operator: set text render mode.
-`protected `[`PDF_PAGECONTENT`](#PDFIOS_8h_1a65016d5e9d8accd51c79ff5f3c10bbea)` `[`m_handle`](RDPDFPageContent.md#interfaceRDPDFPageContent_1aeb479e7214a0fbb7c221a93e8222c820) | 
+`protected ``PDF_PAGECONTENT`` `[`m_handle`](RDPDFPageContent.md#interfaceRDPDFPageContent_1aeb479e7214a0fbb7c221a93e8222c820) | 
 
 ## Members
 
-#### `{property} `[`PDF_PAGECONTENT`](#PDFIOS_8h_1a65016d5e9d8accd51c79ff5f3c10bbea)` `[`handle`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a634c80df1d855fcee9d72faff227c73d) {#interfaceRDPDFPageContent_1a634c80df1d855fcee9d72faff227c73d}
+#### `{property} ``PDF_PAGECONTENT`` `[`handle`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a634c80df1d855fcee9d72faff227c73d) {#interfaceRDPDFPageContent_1a634c80df1d855fcee9d72faff227c73d}
 
 #### `public virtual id `[`init`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a063aefe01a049939b56797f64da688b7)`()` {#interfaceRDPDFPageContent_1a063aefe01a049939b56797f64da688b7}
 
@@ -59,7 +59,7 @@ save current graphic state
 
 restore graphic state
 
-#### `public virtual void `[`gsSet:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a4064a309f395c5b8e26ef2511bfd4f72)`(`[`PDF_PAGE_GSTATE`](#PDFIOS_8h_1ac134312291cce8f04c3f1557fe69017b)` gs)` {#interfaceRDPDFPageContent_1a4064a309f395c5b8e26ef2511bfd4f72}
+#### `public virtual void `[`gsSet:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a4064a309f395c5b8e26ef2511bfd4f72)`(``PDF_PAGE_GSTATE`` gs)` {#interfaceRDPDFPageContent_1a4064a309f395c5b8e26ef2511bfd4f72}
 
 set graphic state, like alpha values.
 
@@ -75,14 +75,14 @@ text section begin
 
 text section end
 
-#### `public virtual void `[`drawImage:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a8f27b25d05d3116ba810a70422e6e826)`(`[`PDF_PAGE_IMAGE`](#PDFIOS_8h_1a9968933247f14d1118f3918c60fc5f39)` img)` {#interfaceRDPDFPageContent_1a8f27b25d05d3116ba810a70422e6e826}
+#### `public virtual void `[`drawImage:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a8f27b25d05d3116ba810a70422e6e826)`(``PDF_PAGE_IMAGE`` img)` {#interfaceRDPDFPageContent_1a8f27b25d05d3116ba810a70422e6e826}
 
 draw an image
 
 #### Parameters
 * `img` image object returned from RDPDFPage.newImageXXX.
 
-#### `public virtual void `[`drawForm:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a133a7c3033f81e96279e7add2b5bb464)`(`[`PDF_PAGE_FORM`](#PDFIOS_8h_1afa77239988edb4636c10c0e3b7043a6e)` form)` {#interfaceRDPDFPageContent_1a133a7c3033f81e96279e7add2b5bb464}
+#### `public virtual void `[`drawForm:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a133a7c3033f81e96279e7add2b5bb464)`(``PDF_PAGE_FORM`` form)` {#interfaceRDPDFPageContent_1a133a7c3033f81e96279e7add2b5bb464}
 
 PDF operator: show form.
 
@@ -110,7 +110,7 @@ show text with special width
 #### Returns
 line count of this text drawing.
 
-#### `public virtual `[`PDF_TEXT_RET`](#PDFObjc_8h_1af313d53c207a6f21070e1e52e8c8f732)` `[`drawText:text:align:width:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a1560051f209763b397b43b84d57b7d6e)`(NSString *,int,float,int max_lines)` {#interfaceRDPDFPageContent_1a1560051f209763b397b43b84d57b7d6e}
+#### `public virtual ``PDF_TEXT_RET`` `[`drawText:text:align:width:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a1560051f209763b397b43b84d57b7d6e)`(NSString *,int,float,int max_lines)` {#interfaceRDPDFPageContent_1a1560051f209763b397b43b84d57b7d6e}
 
 show text with special width and max line count.
 
@@ -258,7 +258,7 @@ PDF operator: move text position relative to previous line.
 
 * `y` in PDF coordinate add to previous line position
 
-#### `public virtual void `[`textSetFont:font:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a5e0bc88477f2e0a5769b3cd3d169fb0f)`(`[`PDF_PAGE_FONT`](#PDFIOS_8h_1a6b7a0c68465fa16be729a34c59036832)`,float size)` {#interfaceRDPDFPageContent_1a5e0bc88477f2e0a5769b3cd3d169fb0f}
+#### `public virtual void `[`textSetFont:font:`](RDPDFPageContent.md#interfaceRDPDFPageContent_1a5e0bc88477f2e0a5769b3cd3d169fb0f)`(``PDF_PAGE_FONT``,float size)` {#interfaceRDPDFPageContent_1a5e0bc88477f2e0a5769b3cd3d169fb0f}
 
 set text font
 
@@ -274,5 +274,5 @@ PDF operator: set text render mode.
 #### Parameters
 * `mode` values as below: 0: filling 1: stroke 2: fill and stroke 3: do nothing 4: fill and set clip path 5: stroke and set clip path 6: fill/stroke/clip 7: set clip path.
 
-#### `protected `[`PDF_PAGECONTENT`](#PDFIOS_8h_1a65016d5e9d8accd51c79ff5f3c10bbea)` `[`m_handle`](RDPDFPageContent.md#interfaceRDPDFPageContent_1aeb479e7214a0fbb7c221a93e8222c820) {#interfaceRDPDFPageContent_1aeb479e7214a0fbb7c221a93e8222c820}
+#### `protected ``PDF_PAGECONTENT`` `[`m_handle`](RDPDFPageContent.md#interfaceRDPDFPageContent_1aeb479e7214a0fbb7c221a93e8222c820) {#interfaceRDPDFPageContent_1aeb479e7214a0fbb7c221a93e8222c820}
 

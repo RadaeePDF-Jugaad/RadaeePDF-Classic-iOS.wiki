@@ -16,7 +16,7 @@ class PDFLayoutView
 `{property} NSUInteger `[`singleViewPageNo`](PDFLayoutView.md#interfacePDFLayoutView_1a8c85ad17562d5482d182a315ce532033) | 
 `public virtual id `[`initWithFrame:`](PDFLayoutView.md#interfacePDFLayoutView_1ab832cf4bae0bc31d5495f8c71cd26c34)`(CGRect frame)` | 
 `public virtual id `[`initWithCoder:`](PDFLayoutView.md#interfacePDFLayoutView_1a7ce6ab9d4af02c0bb10cadcbf1cf9366)`(NSCoder * aDecoder)` | 
-`public virtual BOOL `[`PDFOpen:doc:page_gap:canvas:`](PDFLayoutView.md#interfacePDFLayoutView_1a5bcd7d1e173593fcb8da437cd1884195)`(`[`RDPDFDoc`](RDPDFDoc.md)` *,int,`[`RDPDFCanvas`](RDPDFCanvas.md)` *,id< `[`PDFLayoutDelegate`](#protocolPDFLayoutDelegate-p)` > del)` | 
+`public virtual BOOL `[`PDFOpen:doc:page_gap:canvas:`](PDFLayoutView.md#interfacePDFLayoutView_1a5bcd7d1e173593fcb8da437cd1884195)`(`[`RDPDFDoc`](RDPDFDoc.md)` *,int,`[`RDPDFCanvas`](RDPDFCanvas.md)` *,id< ``PDFLayoutDelegate`` > del)` | 
 `public virtual void `[`PDFClose`](PDFLayoutView.md#interfacePDFLayoutView_1afa98fd183e8c8ec203903329e8f0e22d)`()` | 
 `public virtual int `[`PDFGetVMode`](PDFLayoutView.md#interfacePDFLayoutView_1a633a8908cb5f7d4c05fb49242bbce81f)`()` | 
 `public virtual void `[`PDFSetVMode:`](PDFLayoutView.md#interfacePDFLayoutView_1afd52056cb0e6785b902a30808453f240)`(int vmode)` | 
@@ -98,7 +98,7 @@ class PDFLayoutView
 `protected CGPoint `[`zoomPoint`](PDFLayoutView.md#interfacePDFLayoutView_1a31381d230527022659aa8545725240d8) | 
 `protected UIView * `[`m_child`](PDFLayoutView.md#interfacePDFLayoutView_1ac26a5827fabf0677e9b30340e6c454d5) | 
 `protected `[`RDPDFCanvas`](RDPDFCanvas.md)` * `[`m_canvas`](PDFLayoutView.md#interfacePDFLayoutView_1a08dae6f0f5ecf1777b9054dc1c045a27) | 
-`protected id< `[`PDFLayoutDelegate`](#protocolPDFLayoutDelegate-p)` > `[`m_del`](PDFLayoutView.md#interfacePDFLayoutView_1a83fc0e0841ced429e7401f8f55ad585b) | 
+`protected id< ``PDFLayoutDelegate`` > `[`m_del`](PDFLayoutView.md#interfacePDFLayoutView_1a83fc0e0841ced429e7401f8f55ad585b) | 
 `protected bool `[`m_modified`](PDFLayoutView.md#interfacePDFLayoutView_1ab0fce4dadf1f481ffdaa0fde31377648) | 
 `protected NSTimeInterval `[`m_tstamp`](PDFLayoutView.md#interfacePDFLayoutView_1ac59a363ff7b99ee2454e92c1263bdde9) | 
 `protected NSTimeInterval `[`m_tstamp_tap`](PDFLayoutView.md#interfacePDFLayoutView_1ab69f2ab6dcd2accb0c048752f0d28aad) | 
@@ -162,7 +162,7 @@ class PDFLayoutView
 
 #### `public virtual id `[`initWithCoder:`](PDFLayoutView.md#interfacePDFLayoutView_1a7ce6ab9d4af02c0bb10cadcbf1cf9366)`(NSCoder * aDecoder)` {#interfacePDFLayoutView_1a7ce6ab9d4af02c0bb10cadcbf1cf9366}
 
-#### `public virtual BOOL `[`PDFOpen:doc:page_gap:canvas:`](PDFLayoutView.md#interfacePDFLayoutView_1a5bcd7d1e173593fcb8da437cd1884195)`(`[`RDPDFDoc`](RDPDFDoc.md)` *,int,`[`RDPDFCanvas`](RDPDFCanvas.md)` *,id< `[`PDFLayoutDelegate`](#protocolPDFLayoutDelegate-p)` > del)` {#interfacePDFLayoutView_1a5bcd7d1e173593fcb8da437cd1884195}
+#### `public virtual BOOL `[`PDFOpen:doc:page_gap:canvas:`](PDFLayoutView.md#interfacePDFLayoutView_1a5bcd7d1e173593fcb8da437cd1884195)`(`[`RDPDFDoc`](RDPDFDoc.md)` *,int,`[`RDPDFCanvas`](RDPDFCanvas.md)` *,id< ``PDFLayoutDelegate`` > del)` {#interfacePDFLayoutView_1a5bcd7d1e173593fcb8da437cd1884195}
 
 #### `public virtual void `[`PDFClose`](PDFLayoutView.md#interfacePDFLayoutView_1afa98fd183e8c8ec203903329e8f0e22d)`()` {#interfacePDFLayoutView_1afa98fd183e8c8ec203903329e8f0e22d}
 
@@ -326,7 +326,7 @@ class PDFLayoutView
 
 #### `protected `[`RDPDFCanvas`](RDPDFCanvas.md)` * `[`m_canvas`](PDFLayoutView.md#interfacePDFLayoutView_1a08dae6f0f5ecf1777b9054dc1c045a27) {#interfacePDFLayoutView_1a08dae6f0f5ecf1777b9054dc1c045a27}
 
-#### `protected id< `[`PDFLayoutDelegate`](#protocolPDFLayoutDelegate-p)` > `[`m_del`](PDFLayoutView.md#interfacePDFLayoutView_1a83fc0e0841ced429e7401f8f55ad585b) {#interfacePDFLayoutView_1a83fc0e0841ced429e7401f8f55ad585b}
+#### `protected id< ``PDFLayoutDelegate`` > `[`m_del`](PDFLayoutView.md#interfacePDFLayoutView_1a83fc0e0841ced429e7401f8f55ad585b) {#interfacePDFLayoutView_1a83fc0e0841ced429e7401f8f55ad585b}
 
 #### `protected bool `[`m_modified`](PDFLayoutView.md#interfacePDFLayoutView_1ab0fce4dadf1f481ffdaa0fde31377648) {#interfacePDFLayoutView_1ab0fce4dadf1f481ffdaa0fde31377648}
 

@@ -9,9 +9,9 @@ class RDPDFPage
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} `[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)` `[`handle`](RDPDFPage.md#interfaceRDPDFPage_1a9ec9af15524c4cf909a50acad26825fa) | 
-`public virtual id `[`init:`](RDPDFPage.md#interfaceRDPDFPage_1abe2acc1417b69d57a0814d4841f426ae)`(`[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)` hand)` | create [RDPDFPage](RDPDFPage.md) object, this method is not supplied for developers, but invoked inner.
-`public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceGetRef`](RDPDFPage.md#interfaceRDPDFPage_1ad2bb5c69dd6c92520186f4baeadbf5ed)`()` | advanced function to get reference of annotation object.
+`{property} ``PDF_PAGE`` `[`handle`](RDPDFPage.md#interfaceRDPDFPage_1a9ec9af15524c4cf909a50acad26825fa) | 
+`public virtual id `[`init:`](RDPDFPage.md#interfaceRDPDFPage_1abe2acc1417b69d57a0814d4841f426ae)`(``PDF_PAGE`` hand)` | create [RDPDFPage](RDPDFPage.md) object, this method is not supplied for developers, but invoked inner.
+`public virtual ``PDF_OBJ_REF`` `[`advanceGetRef`](RDPDFPage.md#interfaceRDPDFPage_1ad2bb5c69dd6c92520186f4baeadbf5ed)`()` | advanced function to get reference of annotation object.
 `public virtual void `[`advanceReload`](RDPDFPage.md#interfaceRDPDFPage_1abfbe4f816f341f1289e5e581c23a0a32)`()` | advanced function to reload annotation object, after advanced methods update annotation object data.
 `public virtual bool `[`importAnnot:rect:dat:`](RDPDFPage.md#interfaceRDPDFPage_1a232c257806928f0a840babe7c5449b0c)`(const `[`PDF_RECT`](PDF_RECT.md)` *,const unsigned char *,int dat_len)` | annotation from memory(byte array) a premium license is required for this method.
 `public virtual bool `[`renderThumb:`](RDPDFPage.md#interfaceRDPDFPage_1a41ad56e81c854dae7411c886668820d5)`(`[`RDPDFDIB`](RDPDFDIB.md)` * dib)` | render thumb image to dib object.
@@ -37,7 +37,7 @@ class RDPDFPage
 `public virtual `[`RDPDFAnnot`](RDPDFAnnot.md)` * `[`annotAtPoint:x:`](RDPDFPage.md#interfaceRDPDFPage_1a63a59a55d07ce9bc7b11d06d6a080fac)`(float,float y)` | get annotations by PDF point.
 `public virtual `[`RDPDFAnnot`](RDPDFAnnot.md)` * `[`annotByName:`](RDPDFPage.md#interfaceRDPDFPage_1abf2a64c72ca008f5115ea1566836db3b)`(NSString * name)` | get annotation by name.
 `public virtual bool `[`copyAnnot:annot:`](RDPDFPage.md#interfaceRDPDFPage_1a2331ea92d6a00af6073a602e0beb227a)`(`[`RDPDFAnnot`](RDPDFAnnot.md)` *,const `[`PDF_RECT`](PDF_RECT.md)` * rect)` | clone an annotation object to this page.
-`public virtual bool `[`addAnnot:ref:`](RDPDFPage.md#interfaceRDPDFPage_1af3a56708dc1eb3983894b9fede88fa57)`(`[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)`,int index)` | 
+`public virtual bool `[`addAnnot:ref:`](RDPDFPage.md#interfaceRDPDFPage_1af3a56708dc1eb3983894b9fede88fa57)`(``PDF_OBJ_REF``,int index)` | 
 `public virtual bool `[`addAnnotPopup:parent:rect:`](RDPDFPage.md#interfaceRDPDFPage_1ada30bb563d2fda98b0b7a9a4f735dcf3)`(`[`RDPDFAnnot`](RDPDFAnnot.md)` *,const `[`PDF_RECT`](PDF_RECT.md)` *,bool open)` | 
 `public virtual bool `[`addAnnotMarkup:index1:index2:type:`](RDPDFPage.md#interfaceRDPDFPage_1a58d623b7eb40920d071281cabb263b11)`(int,int,int,int color)` | add a text-markup annotation to page.
 `public virtual bool `[`addAnnotInk:`](RDPDFPage.md#interfaceRDPDFPage_1a6b17611f35b91362481635943abca465)`(`[`RDPDFInk`](RDPDFInk.md)` * ink)` | add hand-writing to page.
@@ -54,23 +54,23 @@ class RDPDFPage
 `public virtual bool `[`addAnnotBitmap:dimage:`](RDPDFPage.md#interfaceRDPDFPage_1a39439b231b5264d8ec62088be071e344)`(`[`RDPDFDocImage`](RDPDFDocImage.md)` *,const `[`PDF_RECT`](PDF_RECT.md)` * rect)` | 
 `public virtual bool `[`addAnnotRichMedia:path_player:path_content:type:dimage:`](RDPDFPage.md#interfaceRDPDFPage_1a6880779501b1097a94b7a2ad3bce1d5c)`(NSString *,NSString *,int,`[`RDPDFDocImage`](RDPDFDocImage.md)` *,const `[`PDF_RECT`](PDF_RECT.md)` * rect)` | add a RichMedia annotation to page.
 `public virtual bool `[`addAnnotAttachment:att:icon:`](RDPDFPage.md#interfaceRDPDFPage_1a0a5ba3a92e887eac5031efd5bd035930)`(NSString *,int,const `[`PDF_RECT`](PDF_RECT.md)` * rect)` | add a file as an attachment to page.
-`public virtual `[`PDF_PAGE_FONT`](#PDFIOS_8h_1a6b7a0c68465fa16be729a34c59036832)` `[`addResFont:`](RDPDFPage.md#interfaceRDPDFPage_1a70fe87b5e2d300adc60890c5a193d62b)`(`[`RDPDFDocFont`](RDPDFDocFont.md)` * font)` | add a font as resource of this page.
-`public virtual `[`PDF_PAGE_IMAGE`](#PDFIOS_8h_1a9968933247f14d1118f3918c60fc5f39)` `[`addResImage:`](RDPDFPage.md#interfaceRDPDFPage_1a5be25fc435291068340b7757fe30be29)`(`[`RDPDFDocImage`](RDPDFDocImage.md)` * image)` | add an image as resource of this page.
-`public virtual `[`PDF_PAGE_GSTATE`](#PDFIOS_8h_1ac134312291cce8f04c3f1557fe69017b)` `[`addResGState:`](RDPDFPage.md#interfaceRDPDFPage_1ab759f627b1291233b24183ee226a3547)`(`[`RDPDFDocGState`](RDPDFDocGState.md)` * gstate)` | add GraphicState as resource of this page.
-`public virtual `[`PDF_PAGE_FORM`](#PDFIOS_8h_1afa77239988edb4636c10c0e3b7043a6e)` `[`addResForm:`](RDPDFPage.md#interfaceRDPDFPage_1ab8535ff10f0dd93c342dfff7c0278e92)`(`[`RDPDFDocForm`](RDPDFDocForm.md)` * form)` | add Form as resource of this page.
+`public virtual ``PDF_PAGE_FONT`` `[`addResFont:`](RDPDFPage.md#interfaceRDPDFPage_1a70fe87b5e2d300adc60890c5a193d62b)`(`[`RDPDFDocFont`](RDPDFDocFont.md)` * font)` | add a font as resource of this page.
+`public virtual ``PDF_PAGE_IMAGE`` `[`addResImage:`](RDPDFPage.md#interfaceRDPDFPage_1a5be25fc435291068340b7757fe30be29)`(`[`RDPDFDocImage`](RDPDFDocImage.md)` * image)` | add an image as resource of this page.
+`public virtual ``PDF_PAGE_GSTATE`` `[`addResGState:`](RDPDFPage.md#interfaceRDPDFPage_1ab759f627b1291233b24183ee226a3547)`(`[`RDPDFDocGState`](RDPDFDocGState.md)` * gstate)` | add GraphicState as resource of this page.
+`public virtual ``PDF_PAGE_FORM`` `[`addResForm:`](RDPDFPage.md#interfaceRDPDFPage_1ab8535ff10f0dd93c342dfff7c0278e92)`(`[`RDPDFDocForm`](RDPDFDocForm.md)` * form)` | add Form as resource of this page.
 `public virtual bool `[`addContent:content:`](RDPDFPage.md#interfaceRDPDFPage_1aef019e62c22e51554fbe14397c5d4696)`(`[`RDPDFPageContent`](RDPDFPageContent.md)` *,bool flush)` | add content stream to this page.
 `public virtual bool `[`addAnnotEditText:`](RDPDFPage.md#interfaceRDPDFPage_1ab013d05c2ad2ea025ef36664fa6482c4)`(const `[`PDF_RECT`](PDF_RECT.md)` * rect)` | add an edit-box.
-`protected `[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)` `[`m_page`](RDPDFPage.md#interfaceRDPDFPage_1a20ffda236f3b9191bf6ae45b9726147b) | 
+`protected ``PDF_PAGE`` `[`m_page`](RDPDFPage.md#interfaceRDPDFPage_1a20ffda236f3b9191bf6ae45b9726147b) | 
 
 ## Members
 
-#### `{property} `[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)` `[`handle`](RDPDFPage.md#interfaceRDPDFPage_1a9ec9af15524c4cf909a50acad26825fa) {#interfaceRDPDFPage_1a9ec9af15524c4cf909a50acad26825fa}
+#### `{property} ``PDF_PAGE`` `[`handle`](RDPDFPage.md#interfaceRDPDFPage_1a9ec9af15524c4cf909a50acad26825fa) {#interfaceRDPDFPage_1a9ec9af15524c4cf909a50acad26825fa}
 
-#### `public virtual id `[`init:`](RDPDFPage.md#interfaceRDPDFPage_1abe2acc1417b69d57a0814d4841f426ae)`(`[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)` hand)` {#interfaceRDPDFPage_1abe2acc1417b69d57a0814d4841f426ae}
+#### `public virtual id `[`init:`](RDPDFPage.md#interfaceRDPDFPage_1abe2acc1417b69d57a0814d4841f426ae)`(``PDF_PAGE`` hand)` {#interfaceRDPDFPage_1abe2acc1417b69d57a0814d4841f426ae}
 
 create [RDPDFPage](RDPDFPage.md) object, this method is not supplied for developers, but invoked inner.
 
-#### `public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceGetRef`](RDPDFPage.md#interfaceRDPDFPage_1ad2bb5c69dd6c92520186f4baeadbf5ed)`()` {#interfaceRDPDFPage_1ad2bb5c69dd6c92520186f4baeadbf5ed}
+#### `public virtual ``PDF_OBJ_REF`` `[`advanceGetRef`](RDPDFPage.md#interfaceRDPDFPage_1ad2bb5c69dd6c92520186f4baeadbf5ed)`()` {#interfaceRDPDFPage_1ad2bb5c69dd6c92520186f4baeadbf5ed}
 
 advanced function to get reference of annotation object.
 
@@ -356,7 +356,7 @@ this method need a professional or premium license.
 #### Returns
 true or false.
 
-#### `public virtual bool `[`addAnnot:ref:`](RDPDFPage.md#interfaceRDPDFPage_1af3a56708dc1eb3983894b9fede88fa57)`(`[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)`,int index)` {#interfaceRDPDFPage_1af3a56708dc1eb3983894b9fede88fa57}
+#### `public virtual bool `[`addAnnot:ref:`](RDPDFPage.md#interfaceRDPDFPage_1af3a56708dc1eb3983894b9fede88fa57)`(``PDF_OBJ_REF``,int index)` {#interfaceRDPDFPage_1af3a56708dc1eb3983894b9fede88fa57}
 
 #### `public virtual bool `[`addAnnotPopup:parent:rect:`](RDPDFPage.md#interfaceRDPDFPage_1ada30bb563d2fda98b0b7a9a4f735dcf3)`(`[`RDPDFAnnot`](RDPDFAnnot.md)` *,const `[`PDF_RECT`](PDF_RECT.md)` *,bool open)` {#interfaceRDPDFPage_1ada30bb563d2fda98b0b7a9a4f735dcf3}
 
@@ -584,7 +584,7 @@ you should re-render page to display modified data. this can be invoked after Ob
 #### Returns
 true or false.
 
-#### `public virtual `[`PDF_PAGE_FONT`](#PDFIOS_8h_1a6b7a0c68465fa16be729a34c59036832)` `[`addResFont:`](RDPDFPage.md#interfaceRDPDFPage_1a70fe87b5e2d300adc60890c5a193d62b)`(`[`RDPDFDocFont`](RDPDFDocFont.md)` * font)` {#interfaceRDPDFPage_1a70fe87b5e2d300adc60890c5a193d62b}
+#### `public virtual ``PDF_PAGE_FONT`` `[`addResFont:`](RDPDFPage.md#interfaceRDPDFPage_1a70fe87b5e2d300adc60890c5a193d62b)`(`[`RDPDFDocFont`](RDPDFDocFont.md)` * font)` {#interfaceRDPDFPage_1a70fe87b5e2d300adc60890c5a193d62b}
 
 add a font as resource of this page.
 
@@ -595,7 +595,7 @@ a premium license is required for this method.
 #### Returns
 ResFont or null.
 
-#### `public virtual `[`PDF_PAGE_IMAGE`](#PDFIOS_8h_1a9968933247f14d1118f3918c60fc5f39)` `[`addResImage:`](RDPDFPage.md#interfaceRDPDFPage_1a5be25fc435291068340b7757fe30be29)`(`[`RDPDFDocImage`](RDPDFDocImage.md)` * image)` {#interfaceRDPDFPage_1a5be25fc435291068340b7757fe30be29}
+#### `public virtual ``PDF_PAGE_IMAGE`` `[`addResImage:`](RDPDFPage.md#interfaceRDPDFPage_1a5be25fc435291068340b7757fe30be29)`(`[`RDPDFDocImage`](RDPDFDocImage.md)` * image)` {#interfaceRDPDFPage_1a5be25fc435291068340b7757fe30be29}
 
 add an image as resource of this page.
 
@@ -606,7 +606,7 @@ a premium license is required for this method.
 #### Returns
 null means failed.
 
-#### `public virtual `[`PDF_PAGE_GSTATE`](#PDFIOS_8h_1ac134312291cce8f04c3f1557fe69017b)` `[`addResGState:`](RDPDFPage.md#interfaceRDPDFPage_1ab759f627b1291233b24183ee226a3547)`(`[`RDPDFDocGState`](RDPDFDocGState.md)` * gstate)` {#interfaceRDPDFPage_1ab759f627b1291233b24183ee226a3547}
+#### `public virtual ``PDF_PAGE_GSTATE`` `[`addResGState:`](RDPDFPage.md#interfaceRDPDFPage_1ab759f627b1291233b24183ee226a3547)`(`[`RDPDFDocGState`](RDPDFDocGState.md)` * gstate)` {#interfaceRDPDFPage_1ab759f627b1291233b24183ee226a3547}
 
 add GraphicState as resource of this page.
 
@@ -617,7 +617,7 @@ a premium license is required for this method.
 #### Returns
 null means failed.
 
-#### `public virtual `[`PDF_PAGE_FORM`](#PDFIOS_8h_1afa77239988edb4636c10c0e3b7043a6e)` `[`addResForm:`](RDPDFPage.md#interfaceRDPDFPage_1ab8535ff10f0dd93c342dfff7c0278e92)`(`[`RDPDFDocForm`](RDPDFDocForm.md)` * form)` {#interfaceRDPDFPage_1ab8535ff10f0dd93c342dfff7c0278e92}
+#### `public virtual ``PDF_PAGE_FORM`` `[`addResForm:`](RDPDFPage.md#interfaceRDPDFPage_1ab8535ff10f0dd93c342dfff7c0278e92)`(`[`RDPDFDocForm`](RDPDFDocForm.md)` * form)` {#interfaceRDPDFPage_1ab8535ff10f0dd93c342dfff7c0278e92}
 
 add Form as resource of this page.
 
@@ -650,5 +650,5 @@ to invoke this function, developers should call RDPDFPage.objsStart or RPDFPage.
 #### Returns
 true or false
 
-#### `protected `[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)` `[`m_page`](RDPDFPage.md#interfaceRDPDFPage_1a20ffda236f3b9191bf6ae45b9726147b) {#interfaceRDPDFPage_1a20ffda236f3b9191bf6ae45b9726147b}
+#### `protected ``PDF_PAGE`` `[`m_page`](RDPDFPage.md#interfaceRDPDFPage_1a20ffda236f3b9191bf6ae45b9726147b) {#interfaceRDPDFPage_1a20ffda236f3b9191bf6ae45b9726147b}
 

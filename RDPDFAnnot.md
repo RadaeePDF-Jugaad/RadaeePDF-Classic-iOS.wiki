@@ -9,9 +9,9 @@ class RDPDFAnnot
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} `[`PDF_ANNOT`](#PDFIOS_8h_1a901b01506e8ee6e9efb8e4d6ffce81ae)` `[`handle`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a9f0436118977bb27f69cdeacb1daec22) | 
-`public virtual id `[`init:page:`](RDPDFAnnot.md#interfaceRDPDFAnnot_1aaeeb4447fc9f88ce39cd32b1586fe33c)`(`[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)`,`[`PDF_ANNOT`](#PDFIOS_8h_1a901b01506e8ee6e9efb8e4d6ffce81ae)` handle)` | create an annotation object, this method is not supplied for developers, but invoked inner.
-`public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceGetRef`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a4ed94b715d23db4209ac038d12ebac6a)`()` | advanced function to get reference of annotation object.
+`{property} ``PDF_ANNOT`` `[`handle`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a9f0436118977bb27f69cdeacb1daec22) | 
+`public virtual id `[`init:page:`](RDPDFAnnot.md#interfaceRDPDFAnnot_1aaeeb4447fc9f88ce39cd32b1586fe33c)`(``PDF_PAGE``,``PDF_ANNOT`` handle)` | create an annotation object, this method is not supplied for developers, but invoked inner.
+`public virtual ``PDF_OBJ_REF`` `[`advanceGetRef`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a4ed94b715d23db4209ac038d12ebac6a)`()` | advanced function to get reference of annotation object.
 `public virtual void `[`advanceReload`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a7b75ea33a26161aa7936303290b63e52)`()` | advanced function to reload annotation object, after advanced methods update annotation object data.
 `public virtual int `[`type`](RDPDFAnnot.md#interfaceRDPDFAnnot_1aef6829d9dfd1ea6dd61f5daaeb7e8fc8)`()` | get annotation type.
 `public virtual int `[`export:buf:`](RDPDFAnnot.md#interfaceRDPDFAnnot_1aead47d35c42851eb9f20cbda80a37711)`(unsigned char *,int len)` | data from annotation.
@@ -128,19 +128,19 @@ class RDPDFAnnot
 `public virtual `[`RDPDFSign`](RDPDFSign.md)` * `[`getSign`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a057da932207a1027fb17fbb18e219688)`()` | get signature field object.
 `public virtual bool `[`MoveToPage:page:`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a81a21a1120ca4683e5992f800a3e7ce0)`(`[`RDPDFPage`](RDPDFPage.md)` *,const `[`PDF_RECT`](PDF_RECT.md)` * rect)` | move annotation to another page.
 `public virtual BOOL `[`canMoveAnnot`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a98484af77fce976cdf39e56edd7bb608)`()` | 
-`public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`getRef`](RDPDFAnnot.md#interfaceRDPDFAnnot_1acd144063409d7ba0a56c5afe458dc1ec)`()` | 
-`protected `[`PDF_ANNOT`](#PDFIOS_8h_1a901b01506e8ee6e9efb8e4d6ffce81ae)` `[`m_handle`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a015879cd1c03bb81902a27116c91d9f2) | 
-`protected `[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)` `[`m_page`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a6e64be1b4444a8808a47712c4889478f) | 
+`public virtual ``PDF_OBJ_REF`` `[`getRef`](RDPDFAnnot.md#interfaceRDPDFAnnot_1acd144063409d7ba0a56c5afe458dc1ec)`()` | 
+`protected ``PDF_ANNOT`` `[`m_handle`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a015879cd1c03bb81902a27116c91d9f2) | 
+`protected ``PDF_PAGE`` `[`m_page`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a6e64be1b4444a8808a47712c4889478f) | 
 
 ## Members
 
-#### `{property} `[`PDF_ANNOT`](#PDFIOS_8h_1a901b01506e8ee6e9efb8e4d6ffce81ae)` `[`handle`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a9f0436118977bb27f69cdeacb1daec22) {#interfaceRDPDFAnnot_1a9f0436118977bb27f69cdeacb1daec22}
+#### `{property} ``PDF_ANNOT`` `[`handle`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a9f0436118977bb27f69cdeacb1daec22) {#interfaceRDPDFAnnot_1a9f0436118977bb27f69cdeacb1daec22}
 
-#### `public virtual id `[`init:page:`](RDPDFAnnot.md#interfaceRDPDFAnnot_1aaeeb4447fc9f88ce39cd32b1586fe33c)`(`[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)`,`[`PDF_ANNOT`](#PDFIOS_8h_1a901b01506e8ee6e9efb8e4d6ffce81ae)` handle)` {#interfaceRDPDFAnnot_1aaeeb4447fc9f88ce39cd32b1586fe33c}
+#### `public virtual id `[`init:page:`](RDPDFAnnot.md#interfaceRDPDFAnnot_1aaeeb4447fc9f88ce39cd32b1586fe33c)`(``PDF_PAGE``,``PDF_ANNOT`` handle)` {#interfaceRDPDFAnnot_1aaeeb4447fc9f88ce39cd32b1586fe33c}
 
 create an annotation object, this method is not supplied for developers, but invoked inner.
 
-#### `public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`advanceGetRef`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a4ed94b715d23db4209ac038d12ebac6a)`()` {#interfaceRDPDFAnnot_1a4ed94b715d23db4209ac038d12ebac6a}
+#### `public virtual ``PDF_OBJ_REF`` `[`advanceGetRef`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a4ed94b715d23db4209ac038d12ebac6a)`()` {#interfaceRDPDFAnnot_1a4ed94b715d23db4209ac038d12ebac6a}
 
 advanced function to get reference of annotation object.
 
@@ -377,7 +377,7 @@ get Path object from Ink annotation.
 
 this method require professional or premium license 
 #### Returns
-a new Path object, you need invoke [Path_destroy()](#PDFIOS_8h_1ae734d5749a6a31589058535ce0711b0a) to free memory.
+a new Path object, you need invoke Path_destroy() to free memory.
 
 #### `public virtual bool `[`setInkPath:`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a33ab6e806082a3226a00b2f400a967c1)`(`[`RDPDFPath`](RDPDFPath.md)` * path)` {#interfaceRDPDFAnnot_1a33ab6e806082a3226a00b2f400a967c1}
 
@@ -396,7 +396,7 @@ get Path object from Polygon annotation.
 
 this method require professional or premium license 
 #### Returns
-a new Path object, you need invoke [Path_destroy()](#PDFIOS_8h_1ae734d5749a6a31589058535ce0711b0a) to free memory.
+a new Path object, you need invoke Path_destroy() to free memory.
 
 #### `public virtual bool `[`setPolygonPath:`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a6a7edf9ab2aba0933a6d17c656892d92)`(`[`RDPDFPath`](RDPDFPath.md)` * path)` {#interfaceRDPDFAnnot_1a6a7edf9ab2aba0933a6d17c656892d92}
 
@@ -415,7 +415,7 @@ get Path object from Polyline annotation.
 
 this method require professional or premium license 
 #### Returns
-a new Path object, you need invoke [Path_destroy()](#PDFIOS_8h_1ae734d5749a6a31589058535ce0711b0a) to free memory.
+a new Path object, you need invoke Path_destroy() to free memory.
 
 #### `public virtual bool `[`setPolylinePath:`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a7fae07e09ecd5ddbd00d4f496a18e97f)`(`[`RDPDFPath`](RDPDFPath.md)` * path)` {#interfaceRDPDFAnnot_1a7fae07e09ecd5ddbd00d4f496a18e97f}
 
@@ -423,7 +423,7 @@ set Path to Polyline annotation.
 
 you need render page again to show modified annotation. this method require professional or premium license 
 #### Parameters
-* `path` [PDF_PATH](#PDFIOS_8h_1a137129bcc035ecf5817a9f70fa6d532b) object. 
+* `path` PDF_PATH object. 
 
 #### Returns
 true or false.
@@ -1228,9 +1228,9 @@ true or false.
 
 #### `public virtual BOOL `[`canMoveAnnot`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a98484af77fce976cdf39e56edd7bb608)`()` {#interfaceRDPDFAnnot_1a98484af77fce976cdf39e56edd7bb608}
 
-#### `public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`getRef`](RDPDFAnnot.md#interfaceRDPDFAnnot_1acd144063409d7ba0a56c5afe458dc1ec)`()` {#interfaceRDPDFAnnot_1acd144063409d7ba0a56c5afe458dc1ec}
+#### `public virtual ``PDF_OBJ_REF`` `[`getRef`](RDPDFAnnot.md#interfaceRDPDFAnnot_1acd144063409d7ba0a56c5afe458dc1ec)`()` {#interfaceRDPDFAnnot_1acd144063409d7ba0a56c5afe458dc1ec}
 
-#### `protected `[`PDF_ANNOT`](#PDFIOS_8h_1a901b01506e8ee6e9efb8e4d6ffce81ae)` `[`m_handle`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a015879cd1c03bb81902a27116c91d9f2) {#interfaceRDPDFAnnot_1a015879cd1c03bb81902a27116c91d9f2}
+#### `protected ``PDF_ANNOT`` `[`m_handle`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a015879cd1c03bb81902a27116c91d9f2) {#interfaceRDPDFAnnot_1a015879cd1c03bb81902a27116c91d9f2}
 
-#### `protected `[`PDF_PAGE`](#PDFIOS_8h_1ae2c24a0461fe31c64fff6033b43b3222)` `[`m_page`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a6e64be1b4444a8808a47712c4889478f) {#interfaceRDPDFAnnot_1a6e64be1b4444a8808a47712c4889478f}
+#### `protected ``PDF_PAGE`` `[`m_page`](RDPDFAnnot.md#interfaceRDPDFAnnot_1a6e64be1b4444a8808a47712c4889478f) {#interfaceRDPDFAnnot_1a6e64be1b4444a8808a47712c4889478f}
 

@@ -9,8 +9,8 @@ class RDPDFOutline
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} `[`PDF_OUTLINE`](#PDFIOS_8h_1a85c17d45e9e94d7f03769b000d5bf2ef)` `[`handle`](RDPDFOutline.md#interfaceRDPDFOutline_1a66e977fbd5a852d87de200f8b137bc59) | 
-`public virtual id `[`init:doc:`](RDPDFOutline.md#interfaceRDPDFOutline_1ae9586b596a413a6b80546752f8459cd0)`(`[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)`,`[`PDF_OUTLINE`](#PDFIOS_8h_1a85c17d45e9e94d7f03769b000d5bf2ef)` handle)` | create an Outline object.
+`{property} ``PDF_OUTLINE`` `[`handle`](RDPDFOutline.md#interfaceRDPDFOutline_1a66e977fbd5a852d87de200f8b137bc59) | 
+`public virtual id `[`init:doc:`](RDPDFOutline.md#interfaceRDPDFOutline_1ae9586b596a413a6b80546752f8459cd0)`(``PDF_DOC``,``PDF_OUTLINE`` handle)` | create an Outline object.
 `public virtual `[`RDPDFOutline`](RDPDFOutline.md)` * `[`next`](RDPDFOutline.md#interfaceRDPDFOutline_1a720eb71761bce4dc578044b8658da4f2)`()` | get next sibling outline.
 `public virtual `[`RDPDFOutline`](RDPDFOutline.md)` * `[`child`](RDPDFOutline.md#interfaceRDPDFOutline_1a217b8ccea1928926f1a1d73141c5f8a4)`()` | get first child outline.
 `public virtual int `[`dest`](RDPDFOutline.md#interfaceRDPDFOutline_1a20382cc62a9ee365a66a71e8bcaab38b)`()` | get dest pageno.
@@ -20,14 +20,14 @@ class RDPDFOutline
 `public virtual bool `[`removeFromDoc`](RDPDFOutline.md#interfaceRDPDFOutline_1a18622b5d499f0944f7401031b43604b7)`()` | remove this outline from PDF Document.
 `public virtual bool `[`addNext:label:pageno:`](RDPDFOutline.md#interfaceRDPDFOutline_1a1aa0015a27494fcba297a1efc3052d1c)`(NSString *,int,float top)` | insert outline after of this Outline.
 `public virtual bool `[`addChild:label:pageno:`](RDPDFOutline.md#interfaceRDPDFOutline_1a19664985ba5bcb706648625530084110)`(NSString *,int,float top)` | insert outline as first child of this Outline.
-`protected `[`PDF_OUTLINE`](#PDFIOS_8h_1a85c17d45e9e94d7f03769b000d5bf2ef)` `[`m_handle`](RDPDFOutline.md#interfaceRDPDFOutline_1a2fe01ece63a7911d32d4e80fbd079668) | 
-`protected `[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)` `[`m_doc`](RDPDFOutline.md#interfaceRDPDFOutline_1a80c882ba5edc71f5ea73b1ce114c489d) | 
+`protected ``PDF_OUTLINE`` `[`m_handle`](RDPDFOutline.md#interfaceRDPDFOutline_1a2fe01ece63a7911d32d4e80fbd079668) | 
+`protected ``PDF_DOC`` `[`m_doc`](RDPDFOutline.md#interfaceRDPDFOutline_1a80c882ba5edc71f5ea73b1ce114c489d) | 
 
 ## Members
 
-#### `{property} `[`PDF_OUTLINE`](#PDFIOS_8h_1a85c17d45e9e94d7f03769b000d5bf2ef)` `[`handle`](RDPDFOutline.md#interfaceRDPDFOutline_1a66e977fbd5a852d87de200f8b137bc59) {#interfaceRDPDFOutline_1a66e977fbd5a852d87de200f8b137bc59}
+#### `{property} ``PDF_OUTLINE`` `[`handle`](RDPDFOutline.md#interfaceRDPDFOutline_1a66e977fbd5a852d87de200f8b137bc59) {#interfaceRDPDFOutline_1a66e977fbd5a852d87de200f8b137bc59}
 
-#### `public virtual id `[`init:doc:`](RDPDFOutline.md#interfaceRDPDFOutline_1ae9586b596a413a6b80546752f8459cd0)`(`[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)`,`[`PDF_OUTLINE`](#PDFIOS_8h_1a85c17d45e9e94d7f03769b000d5bf2ef)` handle)` {#interfaceRDPDFOutline_1ae9586b596a413a6b80546752f8459cd0}
+#### `public virtual id `[`init:doc:`](RDPDFOutline.md#interfaceRDPDFOutline_1ae9586b596a413a6b80546752f8459cd0)`(``PDF_DOC``,``PDF_OUTLINE`` handle)` {#interfaceRDPDFOutline_1ae9586b596a413a6b80546752f8459cd0}
 
 create an Outline object.
 
@@ -108,7 +108,7 @@ a premium license is needed for this method.
 #### Returns
 true or false
 
-#### `protected `[`PDF_OUTLINE`](#PDFIOS_8h_1a85c17d45e9e94d7f03769b000d5bf2ef)` `[`m_handle`](RDPDFOutline.md#interfaceRDPDFOutline_1a2fe01ece63a7911d32d4e80fbd079668) {#interfaceRDPDFOutline_1a2fe01ece63a7911d32d4e80fbd079668}
+#### `protected ``PDF_OUTLINE`` `[`m_handle`](RDPDFOutline.md#interfaceRDPDFOutline_1a2fe01ece63a7911d32d4e80fbd079668) {#interfaceRDPDFOutline_1a2fe01ece63a7911d32d4e80fbd079668}
 
-#### `protected `[`PDF_DOC`](#PDFIOS_8h_1a954646029129458daa4f9e4f2de928f6)` `[`m_doc`](RDPDFOutline.md#interfaceRDPDFOutline_1a80c882ba5edc71f5ea73b1ce114c489d) {#interfaceRDPDFOutline_1a80c882ba5edc71f5ea73b1ce114c489d}
+#### `protected ``PDF_DOC`` `[`m_doc`](RDPDFOutline.md#interfaceRDPDFOutline_1a80c882ba5edc71f5ea73b1ce114c489d) {#interfaceRDPDFOutline_1a80c882ba5edc71f5ea73b1ce114c489d}
 

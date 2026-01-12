@@ -9,13 +9,13 @@ class RDPDFObj
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} `[`PDF_OBJ`](#PDFIOS_8h_1acbe1bfad5df45c608e6356efacf1b425)` `[`handle`](RDPDFObj.md#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c) | 
-`public virtual id `[`init:`](RDPDFObj.md#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000)`(`[`PDF_OBJ`](#PDFIOS_8h_1acbe1bfad5df45c608e6356efacf1b425)` obj)` | 
+`{property} ``PDF_OBJ`` `[`handle`](RDPDFObj.md#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c) | 
+`public virtual id `[`init:`](RDPDFObj.md#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000)`(``PDF_OBJ`` obj)` | 
 `public virtual int `[`getType`](RDPDFObj.md#interfaceRDPDFObj_1a33e0ae4e7c1cff21c7dca1b84709b305)`()` | get type of object
 `public virtual int `[`getIntVal`](RDPDFObj.md#interfaceRDPDFObj_1ad43cfac75a2798450678fde1f0d12bca)`()` | get int value from object.
 `public virtual bool `[`getBoolVal`](RDPDFObj.md#interfaceRDPDFObj_1aa708a6abad57c453d81385dc5ab29da0)`()` | get boolean value from object.
 `public virtual float `[`getRealVal`](RDPDFObj.md#interfaceRDPDFObj_1aa70d181ab554251b1567aafd9da286fe)`()` | get float value from object.
-`public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`getReferenceVal`](RDPDFObj.md#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b)`()` | get cross reference from object.
+`public virtual ``PDF_OBJ_REF`` `[`getReferenceVal`](RDPDFObj.md#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b)`()` | get cross reference from object.
 `public virtual NSString * `[`getNameVal`](RDPDFObj.md#interfaceRDPDFObj_1a3305f45306dddb537617c09ecf716ba9)`()` | get name value from object.
 `public virtual NSString * `[`getAsciiStringVal`](RDPDFObj.md#interfaceRDPDFObj_1a240241194d1fe21994e6460014105237)`()` | get string value from object.
 `public virtual NSString * `[`getTextStringVal`](RDPDFObj.md#interfaceRDPDFObj_1aebca67ba170c3db5b31b3b820b8857ad)`()` | get string value from object.
@@ -23,7 +23,7 @@ class RDPDFObj
 `public virtual void `[`setIntVal:`](RDPDFObj.md#interfaceRDPDFObj_1aafe2e54cc8d5ca5db098df37afe9e01a)`(int v)` | set int value to object, and set object type to int.
 `public virtual void `[`setBoolVal:`](RDPDFObj.md#interfaceRDPDFObj_1a25e5c567da2024f4a9aa88c8b7e15de0)`(bool v)` | set boolean value to object, and set object type to boolean.
 `public virtual void `[`setRealVal:`](RDPDFObj.md#interfaceRDPDFObj_1a7e6acd11ea9924bf23266ff316d8e117)`(float v)` | set float value to object, and set object type to float.
-`public virtual void `[`setReferenceVal:`](RDPDFObj.md#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c)`(`[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` v)` | set cross reference to object, and set object type to reference.
+`public virtual void `[`setReferenceVal:`](RDPDFObj.md#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c)`(``PDF_OBJ_REF`` v)` | set cross reference to object, and set object type to reference.
 `public virtual void `[`setNameVal:`](RDPDFObj.md#interfaceRDPDFObj_1a90d83a69e9d8418f6a34b3a1f37365a2)`(NSString * v)` | set name value to object, and set object type to name.
 `public virtual void `[`setAsciiStringVal:`](RDPDFObj.md#interfaceRDPDFObj_1a1e875a82389d55b50c9dfa5905981849)`(NSString * v)` | set ascii string value to object, and set object type to string.
 `public virtual void `[`setTextStringVal:`](RDPDFObj.md#interfaceRDPDFObj_1a6c5670c2306e91011486cbf30c5fc488)`(NSString * v)` | set unicode string value to object, and set object type to string.
@@ -42,13 +42,13 @@ class RDPDFObj
 `public virtual void `[`arrayInsertItem:`](RDPDFObj.md#interfaceRDPDFObj_1afd475e69bf61bc4ea4c13801f6e132e8)`(int index)` | insert an empty object to array by position.
 `public virtual void `[`arrayRemoveItem:`](RDPDFObj.md#interfaceRDPDFObj_1a169547675924e066700e4908eaadad0c)`(int index)` | remove an item from array
 `public virtual void `[`arrayClear`](RDPDFObj.md#interfaceRDPDFObj_1a134292392fb349a5c81f43d8fd14d653)`()` | remove all items from array.
-`protected `[`PDF_OBJ`](#PDFIOS_8h_1acbe1bfad5df45c608e6356efacf1b425)` `[`m_obj`](RDPDFObj.md#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737) | 
+`protected ``PDF_OBJ`` `[`m_obj`](RDPDFObj.md#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737) | 
 
 ## Members
 
-#### `{property} `[`PDF_OBJ`](#PDFIOS_8h_1acbe1bfad5df45c608e6356efacf1b425)` `[`handle`](RDPDFObj.md#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c) {#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c}
+#### `{property} ``PDF_OBJ`` `[`handle`](RDPDFObj.md#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c) {#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c}
 
-#### `public virtual id `[`init:`](RDPDFObj.md#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000)`(`[`PDF_OBJ`](#PDFIOS_8h_1acbe1bfad5df45c608e6356efacf1b425)` obj)` {#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000}
+#### `public virtual id `[`init:`](RDPDFObj.md#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000)`(``PDF_OBJ`` obj)` {#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000}
 
 #### `public virtual int `[`getType`](RDPDFObj.md#interfaceRDPDFObj_1a33e0ae4e7c1cff21c7dca1b84709b305)`()` {#interfaceRDPDFObj_1a33e0ae4e7c1cff21c7dca1b84709b305}
 
@@ -78,7 +78,7 @@ get float value from object.
 #### Returns
 float value.
 
-#### `public virtual `[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` `[`getReferenceVal`](RDPDFObj.md#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b)`()` {#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b}
+#### `public virtual ``PDF_OBJ_REF`` `[`getReferenceVal`](RDPDFObj.md#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b)`()` {#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b}
 
 get cross reference from object.
 
@@ -137,7 +137,7 @@ set float value to object, and set object type to float.
 #### Parameters
 * `v` float value
 
-#### `public virtual void `[`setReferenceVal:`](RDPDFObj.md#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c)`(`[`PDF_OBJ_REF`](#PDFIOS_8h_1a88c94539333ee32c7cca4529a59fe64e)` v)` {#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c}
+#### `public virtual void `[`setReferenceVal:`](RDPDFObj.md#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c)`(``PDF_OBJ_REF`` v)` {#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c}
 
 set cross reference to object, and set object type to reference.
 
@@ -272,5 +272,5 @@ remove an item from array
 
 remove all items from array.
 
-#### `protected `[`PDF_OBJ`](#PDFIOS_8h_1acbe1bfad5df45c608e6356efacf1b425)` `[`m_obj`](RDPDFObj.md#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737) {#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737}
+#### `protected ``PDF_OBJ`` `[`m_obj`](RDPDFObj.md#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737) {#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737}
 
