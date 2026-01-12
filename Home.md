@@ -1,31 +1,53 @@
-# RadaeePDF Classic iOS API Documentation
+# RadaeePDF Classic iOS SDK Documentation
 
- Members                        | Descriptions                                
---------------------------------|---------------------------------------------
-`class `[`PDFLayoutView`](PDFLayoutView.md) | 
-`class `[`RDPDFAnnot`](RDPDFAnnot.md) | 
-`class `[`RDPDFCanvas`](RDPDFCanvas.md) | 
-`class `[`RDPDFDIB`](RDPDFDIB.md) | 
-`class `[`RDPDFDoc`](RDPDFDoc.md) | 
-`class `[`RDPDFDocFont`](RDPDFDocFont.md) | 
-`class `[`RDPDFDocForm`](RDPDFDocForm.md) | 
-`class `[`RDPDFDocGState`](RDPDFDocGState.md) | 
-`class `[`RDPDFDocImage`](RDPDFDocImage.md) | 
-`class `[`RDPDFFinder`](RDPDFFinder.md) | 
-`class `[`RDPDFImportCtx`](RDPDFImportCtx.md) | 
-`class `[`RDPDFInk`](RDPDFInk.md) | 
-`class `[`RDPDFMatrix`](RDPDFMatrix.md) | 
-`class `[`RDPDFObj`](RDPDFObj.md) | 
-`class `[`RDPDFOutline`](RDPDFOutline.md) | 
-`class `[`RDPDFPage`](RDPDFPage.md) | 
-`class `[`RDPDFPageContent`](RDPDFPageContent.md) | 
-`class `[`RDPDFPath`](RDPDFPath.md) | 
-`class `[`RDPDFSign`](RDPDFSign.md) | 
-`class `[`RDPDFThumb`](RDPDFThumb.md) | 
-`class `[`RDPDFView`](RDPDFView.md) | 
-`struct `[`_PDF_TEXT_RET_`](_PDF_TEXT_RET_.md) | 
-`struct `[`PDF_DEST`](PDF_DEST.md) | 
-`struct `[`PDF_POINT`](PDF_POINT.md) | 
-`struct `[`PDF_RECT`](PDF_RECT.md) | 
-`struct `[`PDF_SIZE`](PDF_SIZE.md) | 
+Welcome to the **RadaeePDF Classic iOS SDK** documentation.
 
+## 📚 Quick Navigation
+
+| Section | Description |
+|---------|-------------|
+| [Core Classes](#core-classes) | Document and Page management |
+| [View Components](#view-components) | Displaying PDFs in your app |
+| [Annotations](#annotations--content) | Handling annotations and content |
+
+## 🔧 Main Components
+
+### Core Classes
+- [RDPDFDoc](RDPDFDoc) - Main Document class
+- [RDPDFPage](RDPDFPage) - Page operations
+- [RDPDFPageContent](RDPDFPageContent) - Page content manipulation
+
+### View Components
+- [PDFLayoutView](PDFLayoutView) - Advanced PDF View with layout support
+- [RDPDFView](RDPDFView) - Base View class
+- [RDPDFCanvas](RDPDFCanvas) - Canvas for drawing
+- [RDPDFThumb](RDPDFThumb) - Thumbnail view
+
+### Annotations & Content
+- [RDPDFAnnot](RDPDFAnnot) - Base Annotation class
+- [RDPDFData](RDPDFData) - Data handling
+- [RDPDFInk](RDPDFInk) - Ink annotations
+- [RDPDFPath](RDPDFPath) - Path objects
+- [RDPDFOutline](RDPDFOutline) - Bookmarks/Outlines
+- [RDPDFSign](RDPDFSign) - Digital Signatures
+- [RDPDFObj](RDPDFObj) - Low-level PDF Objects
+
+### Graphics & Resources
+- [RDPDFDIB](RDPDFDIB) - Device Independent Bitmap
+- [RDPDFMatrix](RDPDFMatrix) - Transformation Matrix
+- [RDPDFDocFont](RDPDFDocFont) - Font handling
+- [RDPDFDocForm](RDPDFDocForm) - Form handling
+- [RDPDFDocGState](RDPDFDocGState) - Graphic State
+- [RDPDFDocImage](RDPDFDocImage) - Image handling
+- [RDPDFImportCtx](RDPDFImportCtx) - Import Context
+
+### Utilities & Structures
+- [RDPDFFinder](RDPDFFinder) - Text search
+- [PDF_RECT](PDF_RECT) - Rectangle structure
+- [PDF_POINT](PDF_POINT) - Point structure
+- [PDF_SIZE](PDF_SIZE) - Size structure
+- [PDF_DEST](PDF_DEST) - Destination structure
+
+---
+
+*Generated for RadaeePDF Classic iOS*
