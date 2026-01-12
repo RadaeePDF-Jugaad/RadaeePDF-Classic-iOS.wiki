@@ -6,9 +6,9 @@ Welcome to the **RadaeePDF Classic iOS SDK** documentation.
 
 | Section | Description |
 |---------|-------------|
-| [Core Classes](#core-classes) | Document and Page management |
-| [View Components](#view-components) | Displaying PDFs in your app |
-| [Annotations](#annotations--content) | Handling annotations and content |
+| [Core Classes] | Document and Page management |
+| [View Components] | Displaying PDFs in your app |
+| [Annotations] | Handling annotations and content |
 
 ## 🔧 Main Components
 
