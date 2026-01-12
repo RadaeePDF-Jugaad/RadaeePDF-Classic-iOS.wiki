@@ -9,104 +9,104 @@ class RDPDFObj
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} ``PDF_OBJ`` `[`handle`](RDPDFObj#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c) | 
-`public virtual id `[`init:`](RDPDFObj#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000)`(``PDF_OBJ`` obj)` | 
-`public virtual int `[`getType`](RDPDFObj#interfaceRDPDFObj_1a33e0ae4e7c1cff21c7dca1b84709b305)`()` | get type of object
-`public virtual int `[`getIntVal`](RDPDFObj#interfaceRDPDFObj_1ad43cfac75a2798450678fde1f0d12bca)`()` | get int value from object.
-`public virtual bool `[`getBoolVal`](RDPDFObj#interfaceRDPDFObj_1aa708a6abad57c453d81385dc5ab29da0)`()` | get boolean value from object.
-`public virtual float `[`getRealVal`](RDPDFObj#interfaceRDPDFObj_1aa70d181ab554251b1567aafd9da286fe)`()` | get float value from object.
-`public virtual ``PDF_OBJ_REF`` `[`getReferenceVal`](RDPDFObj#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b)`()` | get cross reference from object.
-`public virtual NSString * `[`getNameVal`](RDPDFObj#interfaceRDPDFObj_1a3305f45306dddb537617c09ecf716ba9)`()` | get name value from object.
-`public virtual NSString * `[`getAsciiStringVal`](RDPDFObj#interfaceRDPDFObj_1a240241194d1fe21994e6460014105237)`()` | get string value from object.
-`public virtual NSString * `[`getTextStringVal`](RDPDFObj#interfaceRDPDFObj_1aebca67ba170c3db5b31b3b820b8857ad)`()` | get string value from object.
-`public virtual const unsigned char * `[`getHexStrngVal:`](RDPDFObj#interfaceRDPDFObj_1a3771f058ee5fa6cac3705dbbc2fec68a)`(int * plen)` | get string value from object.
-`public virtual void `[`setIntVal:`](RDPDFObj#interfaceRDPDFObj_1aafe2e54cc8d5ca5db098df37afe9e01a)`(int v)` | set int value to object, and set object type to int.
-`public virtual void `[`setBoolVal:`](RDPDFObj#interfaceRDPDFObj_1a25e5c567da2024f4a9aa88c8b7e15de0)`(bool v)` | set boolean value to object, and set object type to boolean.
-`public virtual void `[`setRealVal:`](RDPDFObj#interfaceRDPDFObj_1a7e6acd11ea9924bf23266ff316d8e117)`(float v)` | set float value to object, and set object type to float.
-`public virtual void `[`setReferenceVal:`](RDPDFObj#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c)`(``PDF_OBJ_REF`` v)` | set cross reference to object, and set object type to reference.
-`public virtual void `[`setNameVal:`](RDPDFObj#interfaceRDPDFObj_1a90d83a69e9d8418f6a34b3a1f37365a2)`(NSString * v)` | set name value to object, and set object type to name.
-`public virtual void `[`setAsciiStringVal:`](RDPDFObj#interfaceRDPDFObj_1a1e875a82389d55b50c9dfa5905981849)`(NSString * v)` | set ascii string value to object, and set object type to string.
-`public virtual void `[`setTextStringVal:`](RDPDFObj#interfaceRDPDFObj_1a6c5670c2306e91011486cbf30c5fc488)`(NSString * v)` | set unicode string value to object, and set object type to string.
-`public virtual void `[`setHexStringVal:v:`](RDPDFObj#interfaceRDPDFObj_1a80438197fa57b25f905ddc6833a1e84f)`(unsigned char *,int len)` | set binary string value to object, and set object type to string.
-`public virtual void `[`setDictionary`](RDPDFObj#interfaceRDPDFObj_1a119edcc4f773368937b7036df865d0b1)`()` | 
-`public virtual int `[`dictGetItemCount`](RDPDFObj#interfaceRDPDFObj_1a0e52bb549d37b2a8ae8f40cef3307050)`()` | get item count of dictionary or stream obj
-`public virtual NSString * `[`dictGetItemTag:`](RDPDFObj#interfaceRDPDFObj_1a8a4f66e24280dbcf20c52333269e4ad7)`(int index)` | get item name of dictionary or stream by index
-`public virtual `[`RDPDFObj`](RDPDFObj)` * `[`dictGetItemByIndex:`](RDPDFObj#interfaceRDPDFObj_1ab0789cada45cfdee9fa3a92e19c7927f)`(int index)` | get item of dictionary or stream by index
-`public virtual `[`RDPDFObj`](RDPDFObj)` * `[`dictGetItemByTag:`](RDPDFObj#interfaceRDPDFObj_1a9a6ec6dbf5ea5442695822d11b6b2f3b)`(NSString * tag)` | get item of dictionary or stream by tag
-`public virtual void `[`dictSetItem:`](RDPDFObj#interfaceRDPDFObj_1aee4c789849dfc994a72028fa0392666b)`(NSString * tag)` | set empty object to item by tag.
-`public virtual void `[`dictRemoveItem:`](RDPDFObj#interfaceRDPDFObj_1abee68c3855da20034fa19ebf53fdf702)`(NSString * tag)` | remove item by tag
-`public virtual void `[`setArray`](RDPDFObj#interfaceRDPDFObj_1a979f89754d2888af362cfd9df0b56c05)`()` | 
-`public virtual int `[`arrayGetItemCount`](RDPDFObj#interfaceRDPDFObj_1a7e576c9835f7648a7cb7cd2b7f4577fb)`()` | get item count of array
-`public virtual `[`RDPDFObj`](RDPDFObj)` * `[`arrayGetItem:`](RDPDFObj#interfaceRDPDFObj_1acace3a5ee49444224f439605429df2be)`(int index)` | get item of array by index.
-`public virtual void `[`arrayAppendItem`](RDPDFObj#interfaceRDPDFObj_1a7ddeaffa3c87f3b8c76fc35505f0b934)`()` | add an empty object to tail of array.
-`public virtual void `[`arrayInsertItem:`](RDPDFObj#interfaceRDPDFObj_1afd475e69bf61bc4ea4c13801f6e132e8)`(int index)` | insert an empty object to array by position.
-`public virtual void `[`arrayRemoveItem:`](RDPDFObj#interfaceRDPDFObj_1a169547675924e066700e4908eaadad0c)`(int index)` | remove an item from array
-`public virtual void `[`arrayClear`](RDPDFObj#interfaceRDPDFObj_1a134292392fb349a5c81f43d8fd14d653)`()` | remove all items from array.
-`protected ``PDF_OBJ`` `[`m_obj`](RDPDFObj#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737) | 
+`{property} ``PDF_OBJ`` `[`handle`](#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c) | 
+`public virtual id `[`init:`](#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000)`(``PDF_OBJ`` obj)` | 
+`public virtual int `[`getType`](#interfaceRDPDFObj_1a33e0ae4e7c1cff21c7dca1b84709b305)`()` | get type of object
+`public virtual int `[`getIntVal`](#interfaceRDPDFObj_1ad43cfac75a2798450678fde1f0d12bca)`()` | get int value from object.
+`public virtual bool `[`getBoolVal`](#interfaceRDPDFObj_1aa708a6abad57c453d81385dc5ab29da0)`()` | get boolean value from object.
+`public virtual float `[`getRealVal`](#interfaceRDPDFObj_1aa70d181ab554251b1567aafd9da286fe)`()` | get float value from object.
+`public virtual ``PDF_OBJ_REF`` `[`getReferenceVal`](#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b)`()` | get cross reference from object.
+`public virtual NSString * `[`getNameVal`](#interfaceRDPDFObj_1a3305f45306dddb537617c09ecf716ba9)`()` | get name value from object.
+`public virtual NSString * `[`getAsciiStringVal`](#interfaceRDPDFObj_1a240241194d1fe21994e6460014105237)`()` | get string value from object.
+`public virtual NSString * `[`getTextStringVal`](#interfaceRDPDFObj_1aebca67ba170c3db5b31b3b820b8857ad)`()` | get string value from object.
+`public virtual const unsigned char * `[`getHexStrngVal:`](#interfaceRDPDFObj_1a3771f058ee5fa6cac3705dbbc2fec68a)`(int * plen)` | get string value from object.
+`public virtual void `[`setIntVal:`](#interfaceRDPDFObj_1aafe2e54cc8d5ca5db098df37afe9e01a)`(int v)` | set int value to object, and set object type to int.
+`public virtual void `[`setBoolVal:`](#interfaceRDPDFObj_1a25e5c567da2024f4a9aa88c8b7e15de0)`(bool v)` | set boolean value to object, and set object type to boolean.
+`public virtual void `[`setRealVal:`](#interfaceRDPDFObj_1a7e6acd11ea9924bf23266ff316d8e117)`(float v)` | set float value to object, and set object type to float.
+`public virtual void `[`setReferenceVal:`](#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c)`(``PDF_OBJ_REF`` v)` | set cross reference to object, and set object type to reference.
+`public virtual void `[`setNameVal:`](#interfaceRDPDFObj_1a90d83a69e9d8418f6a34b3a1f37365a2)`(NSString * v)` | set name value to object, and set object type to name.
+`public virtual void `[`setAsciiStringVal:`](#interfaceRDPDFObj_1a1e875a82389d55b50c9dfa5905981849)`(NSString * v)` | set ascii string value to object, and set object type to string.
+`public virtual void `[`setTextStringVal:`](#interfaceRDPDFObj_1a6c5670c2306e91011486cbf30c5fc488)`(NSString * v)` | set unicode string value to object, and set object type to string.
+`public virtual void `[`setHexStringVal:v:`](#interfaceRDPDFObj_1a80438197fa57b25f905ddc6833a1e84f)`(unsigned char *,int len)` | set binary string value to object, and set object type to string.
+`public virtual void `[`setDictionary`](#interfaceRDPDFObj_1a119edcc4f773368937b7036df865d0b1)`()` | 
+`public virtual int `[`dictGetItemCount`](#interfaceRDPDFObj_1a0e52bb549d37b2a8ae8f40cef3307050)`()` | get item count of dictionary or stream obj
+`public virtual NSString * `[`dictGetItemTag:`](#interfaceRDPDFObj_1a8a4f66e24280dbcf20c52333269e4ad7)`(int index)` | get item name of dictionary or stream by index
+`public virtual `[`RDPDFObj`](#interfaceRDPDFObj)` * `[`dictGetItemByIndex:`](#interfaceRDPDFObj_1ab0789cada45cfdee9fa3a92e19c7927f)`(int index)` | get item of dictionary or stream by index
+`public virtual `[`RDPDFObj`](#interfaceRDPDFObj)` * `[`dictGetItemByTag:`](#interfaceRDPDFObj_1a9a6ec6dbf5ea5442695822d11b6b2f3b)`(NSString * tag)` | get item of dictionary or stream by tag
+`public virtual void `[`dictSetItem:`](#interfaceRDPDFObj_1aee4c789849dfc994a72028fa0392666b)`(NSString * tag)` | set empty object to item by tag.
+`public virtual void `[`dictRemoveItem:`](#interfaceRDPDFObj_1abee68c3855da20034fa19ebf53fdf702)`(NSString * tag)` | remove item by tag
+`public virtual void `[`setArray`](#interfaceRDPDFObj_1a979f89754d2888af362cfd9df0b56c05)`()` | 
+`public virtual int `[`arrayGetItemCount`](#interfaceRDPDFObj_1a7e576c9835f7648a7cb7cd2b7f4577fb)`()` | get item count of array
+`public virtual `[`RDPDFObj`](#interfaceRDPDFObj)` * `[`arrayGetItem:`](#interfaceRDPDFObj_1acace3a5ee49444224f439605429df2be)`(int index)` | get item of array by index.
+`public virtual void `[`arrayAppendItem`](#interfaceRDPDFObj_1a7ddeaffa3c87f3b8c76fc35505f0b934)`()` | add an empty object to tail of array.
+`public virtual void `[`arrayInsertItem:`](#interfaceRDPDFObj_1afd475e69bf61bc4ea4c13801f6e132e8)`(int index)` | insert an empty object to array by position.
+`public virtual void `[`arrayRemoveItem:`](#interfaceRDPDFObj_1a169547675924e066700e4908eaadad0c)`(int index)` | remove an item from array
+`public virtual void `[`arrayClear`](#interfaceRDPDFObj_1a134292392fb349a5c81f43d8fd14d653)`()` | remove all items from array.
+`protected ``PDF_OBJ`` `[`m_obj`](#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737) | 
 
 ## Members
 
-#### `{property} ``PDF_OBJ`` `[`handle`](RDPDFObj#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c) {#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c}
+#### `{property} ``PDF_OBJ`` `[`handle`](#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c) {#interfaceRDPDFObj_1a80ab45b915a5129dce3ed473744c426c}
 
-#### `public virtual id `[`init:`](RDPDFObj#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000)`(``PDF_OBJ`` obj)` {#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000}
+#### `public virtual id `[`init:`](#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000)`(``PDF_OBJ`` obj)` {#interfaceRDPDFObj_1ad994f9a5912ab4e3c8d666f40e13d000}
 
-#### `public virtual int `[`getType`](RDPDFObj#interfaceRDPDFObj_1a33e0ae4e7c1cff21c7dca1b84709b305)`()` {#interfaceRDPDFObj_1a33e0ae4e7c1cff21c7dca1b84709b305}
+#### `public virtual int `[`getType`](#interfaceRDPDFObj_1a33e0ae4e7c1cff21c7dca1b84709b305)`()` {#interfaceRDPDFObj_1a33e0ae4e7c1cff21c7dca1b84709b305}
 
 get type of object
 
 #### Returns
 object type as following: null = 0, boolean = 1, int = 2, real = 3, string = 4, name = 5, array = 6, dictionary = 7, reference = 8, stream = 9, others unknown.,
 
-#### `public virtual int `[`getIntVal`](RDPDFObj#interfaceRDPDFObj_1ad43cfac75a2798450678fde1f0d12bca)`()` {#interfaceRDPDFObj_1ad43cfac75a2798450678fde1f0d12bca}
+#### `public virtual int `[`getIntVal`](#interfaceRDPDFObj_1ad43cfac75a2798450678fde1f0d12bca)`()` {#interfaceRDPDFObj_1ad43cfac75a2798450678fde1f0d12bca}
 
 get int value from object.
 
 #### Returns
 int value.
 
-#### `public virtual bool `[`getBoolVal`](RDPDFObj#interfaceRDPDFObj_1aa708a6abad57c453d81385dc5ab29da0)`()` {#interfaceRDPDFObj_1aa708a6abad57c453d81385dc5ab29da0}
+#### `public virtual bool `[`getBoolVal`](#interfaceRDPDFObj_1aa708a6abad57c453d81385dc5ab29da0)`()` {#interfaceRDPDFObj_1aa708a6abad57c453d81385dc5ab29da0}
 
 get boolean value from object.
 
 #### Returns
 boolean value.
 
-#### `public virtual float `[`getRealVal`](RDPDFObj#interfaceRDPDFObj_1aa70d181ab554251b1567aafd9da286fe)`()` {#interfaceRDPDFObj_1aa70d181ab554251b1567aafd9da286fe}
+#### `public virtual float `[`getRealVal`](#interfaceRDPDFObj_1aa70d181ab554251b1567aafd9da286fe)`()` {#interfaceRDPDFObj_1aa70d181ab554251b1567aafd9da286fe}
 
 get float value from object.
 
 #### Returns
 float value.
 
-#### `public virtual ``PDF_OBJ_REF`` `[`getReferenceVal`](RDPDFObj#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b)`()` {#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b}
+#### `public virtual ``PDF_OBJ_REF`` `[`getReferenceVal`](#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b)`()` {#interfaceRDPDFObj_1af26f5d4e54dbb2ce95e8586451ec576b}
 
 get cross reference from object.
 
 #### Returns
 cross reference item.
 
-#### `public virtual NSString * `[`getNameVal`](RDPDFObj#interfaceRDPDFObj_1a3305f45306dddb537617c09ecf716ba9)`()` {#interfaceRDPDFObj_1a3305f45306dddb537617c09ecf716ba9}
+#### `public virtual NSString * `[`getNameVal`](#interfaceRDPDFObj_1a3305f45306dddb537617c09ecf716ba9)`()` {#interfaceRDPDFObj_1a3305f45306dddb537617c09ecf716ba9}
 
 get name value from object.
 
 #### Returns
 name value.
 
-#### `public virtual NSString * `[`getAsciiStringVal`](RDPDFObj#interfaceRDPDFObj_1a240241194d1fe21994e6460014105237)`()` {#interfaceRDPDFObj_1a240241194d1fe21994e6460014105237}
+#### `public virtual NSString * `[`getAsciiStringVal`](#interfaceRDPDFObj_1a240241194d1fe21994e6460014105237)`()` {#interfaceRDPDFObj_1a240241194d1fe21994e6460014105237}
 
 get string value from object.
 
 #### Returns
 ascii string value.
 
-#### `public virtual NSString * `[`getTextStringVal`](RDPDFObj#interfaceRDPDFObj_1aebca67ba170c3db5b31b3b820b8857ad)`()` {#interfaceRDPDFObj_1aebca67ba170c3db5b31b3b820b8857ad}
+#### `public virtual NSString * `[`getTextStringVal`](#interfaceRDPDFObj_1aebca67ba170c3db5b31b3b820b8857ad)`()` {#interfaceRDPDFObj_1aebca67ba170c3db5b31b3b820b8857ad}
 
 get string value from object.
 
 #### Returns
 Unicode string value.
 
-#### `public virtual const unsigned char * `[`getHexStrngVal:`](RDPDFObj#interfaceRDPDFObj_1a3771f058ee5fa6cac3705dbbc2fec68a)`(int * plen)` {#interfaceRDPDFObj_1a3771f058ee5fa6cac3705dbbc2fec68a}
+#### `public virtual const unsigned char * `[`getHexStrngVal:`](#interfaceRDPDFObj_1a3771f058ee5fa6cac3705dbbc2fec68a)`(int * plen)` {#interfaceRDPDFObj_1a3771f058ee5fa6cac3705dbbc2fec68a}
 
 get string value from object.
 
@@ -116,56 +116,56 @@ get string value from object.
 #### Returns
 binary string value.
 
-#### `public virtual void `[`setIntVal:`](RDPDFObj#interfaceRDPDFObj_1aafe2e54cc8d5ca5db098df37afe9e01a)`(int v)` {#interfaceRDPDFObj_1aafe2e54cc8d5ca5db098df37afe9e01a}
+#### `public virtual void `[`setIntVal:`](#interfaceRDPDFObj_1aafe2e54cc8d5ca5db098df37afe9e01a)`(int v)` {#interfaceRDPDFObj_1aafe2e54cc8d5ca5db098df37afe9e01a}
 
 set int value to object, and set object type to int.
 
 #### Parameters
 * `v` int value
 
-#### `public virtual void `[`setBoolVal:`](RDPDFObj#interfaceRDPDFObj_1a25e5c567da2024f4a9aa88c8b7e15de0)`(bool v)` {#interfaceRDPDFObj_1a25e5c567da2024f4a9aa88c8b7e15de0}
+#### `public virtual void `[`setBoolVal:`](#interfaceRDPDFObj_1a25e5c567da2024f4a9aa88c8b7e15de0)`(bool v)` {#interfaceRDPDFObj_1a25e5c567da2024f4a9aa88c8b7e15de0}
 
 set boolean value to object, and set object type to boolean.
 
 #### Parameters
 * `v` boolean value
 
-#### `public virtual void `[`setRealVal:`](RDPDFObj#interfaceRDPDFObj_1a7e6acd11ea9924bf23266ff316d8e117)`(float v)` {#interfaceRDPDFObj_1a7e6acd11ea9924bf23266ff316d8e117}
+#### `public virtual void `[`setRealVal:`](#interfaceRDPDFObj_1a7e6acd11ea9924bf23266ff316d8e117)`(float v)` {#interfaceRDPDFObj_1a7e6acd11ea9924bf23266ff316d8e117}
 
 set float value to object, and set object type to float.
 
 #### Parameters
 * `v` float value
 
-#### `public virtual void `[`setReferenceVal:`](RDPDFObj#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c)`(``PDF_OBJ_REF`` v)` {#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c}
+#### `public virtual void `[`setReferenceVal:`](#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c)`(``PDF_OBJ_REF`` v)` {#interfaceRDPDFObj_1a06785f27097dccc9e6f251829c6f703c}
 
 set cross reference to object, and set object type to reference.
 
 #### Parameters
 * `v` cross reference
 
-#### `public virtual void `[`setNameVal:`](RDPDFObj#interfaceRDPDFObj_1a90d83a69e9d8418f6a34b3a1f37365a2)`(NSString * v)` {#interfaceRDPDFObj_1a90d83a69e9d8418f6a34b3a1f37365a2}
+#### `public virtual void `[`setNameVal:`](#interfaceRDPDFObj_1a90d83a69e9d8418f6a34b3a1f37365a2)`(NSString * v)` {#interfaceRDPDFObj_1a90d83a69e9d8418f6a34b3a1f37365a2}
 
 set name value to object, and set object type to name.
 
 #### Parameters
 * `v` name value
 
-#### `public virtual void `[`setAsciiStringVal:`](RDPDFObj#interfaceRDPDFObj_1a1e875a82389d55b50c9dfa5905981849)`(NSString * v)` {#interfaceRDPDFObj_1a1e875a82389d55b50c9dfa5905981849}
+#### `public virtual void `[`setAsciiStringVal:`](#interfaceRDPDFObj_1a1e875a82389d55b50c9dfa5905981849)`(NSString * v)` {#interfaceRDPDFObj_1a1e875a82389d55b50c9dfa5905981849}
 
 set ascii string value to object, and set object type to string.
 
 #### Parameters
 * `v` ascii string value
 
-#### `public virtual void `[`setTextStringVal:`](RDPDFObj#interfaceRDPDFObj_1a6c5670c2306e91011486cbf30c5fc488)`(NSString * v)` {#interfaceRDPDFObj_1a6c5670c2306e91011486cbf30c5fc488}
+#### `public virtual void `[`setTextStringVal:`](#interfaceRDPDFObj_1a6c5670c2306e91011486cbf30c5fc488)`(NSString * v)` {#interfaceRDPDFObj_1a6c5670c2306e91011486cbf30c5fc488}
 
 set unicode string value to object, and set object type to string.
 
 #### Parameters
 * `v` unicode string value
 
-#### `public virtual void `[`setHexStringVal:v:`](RDPDFObj#interfaceRDPDFObj_1a80438197fa57b25f905ddc6833a1e84f)`(unsigned char *,int len)` {#interfaceRDPDFObj_1a80438197fa57b25f905ddc6833a1e84f}
+#### `public virtual void `[`setHexStringVal:v:`](#interfaceRDPDFObj_1a80438197fa57b25f905ddc6833a1e84f)`(unsigned char *,int len)` {#interfaceRDPDFObj_1a80438197fa57b25f905ddc6833a1e84f}
 
 set binary string value to object, and set object type to string.
 
@@ -174,16 +174,16 @@ set binary string value to object, and set object type to string.
 
 * `len` binary string length
 
-#### `public virtual void `[`setDictionary`](RDPDFObj#interfaceRDPDFObj_1a119edcc4f773368937b7036df865d0b1)`()` {#interfaceRDPDFObj_1a119edcc4f773368937b7036df865d0b1}
+#### `public virtual void `[`setDictionary`](#interfaceRDPDFObj_1a119edcc4f773368937b7036df865d0b1)`()` {#interfaceRDPDFObj_1a119edcc4f773368937b7036df865d0b1}
 
-#### `public virtual int `[`dictGetItemCount`](RDPDFObj#interfaceRDPDFObj_1a0e52bb549d37b2a8ae8f40cef3307050)`()` {#interfaceRDPDFObj_1a0e52bb549d37b2a8ae8f40cef3307050}
+#### `public virtual int `[`dictGetItemCount`](#interfaceRDPDFObj_1a0e52bb549d37b2a8ae8f40cef3307050)`()` {#interfaceRDPDFObj_1a0e52bb549d37b2a8ae8f40cef3307050}
 
 get item count of dictionary or stream obj
 
 #### Returns
 count.
 
-#### `public virtual NSString * `[`dictGetItemTag:`](RDPDFObj#interfaceRDPDFObj_1a8a4f66e24280dbcf20c52333269e4ad7)`(int index)` {#interfaceRDPDFObj_1a8a4f66e24280dbcf20c52333269e4ad7}
+#### `public virtual NSString * `[`dictGetItemTag:`](#interfaceRDPDFObj_1a8a4f66e24280dbcf20c52333269e4ad7)`(int index)` {#interfaceRDPDFObj_1a8a4f66e24280dbcf20c52333269e4ad7}
 
 get item name of dictionary or stream by index
 
@@ -193,7 +193,7 @@ get item name of dictionary or stream by index
 #### Returns
 tag of item.
 
-#### `public virtual `[`RDPDFObj`](RDPDFObj)` * `[`dictGetItemByIndex:`](RDPDFObj#interfaceRDPDFObj_1ab0789cada45cfdee9fa3a92e19c7927f)`(int index)` {#interfaceRDPDFObj_1ab0789cada45cfdee9fa3a92e19c7927f}
+#### `public virtual `[`RDPDFObj`](#interfaceRDPDFObj)` * `[`dictGetItemByIndex:`](#interfaceRDPDFObj_1ab0789cada45cfdee9fa3a92e19c7927f)`(int index)` {#interfaceRDPDFObj_1ab0789cada45cfdee9fa3a92e19c7927f}
 
 get item of dictionary or stream by index
 
@@ -203,7 +203,7 @@ get item of dictionary or stream by index
 #### Returns
 PDF object data.
 
-#### `public virtual `[`RDPDFObj`](RDPDFObj)` * `[`dictGetItemByTag:`](RDPDFObj#interfaceRDPDFObj_1a9a6ec6dbf5ea5442695822d11b6b2f3b)`(NSString * tag)` {#interfaceRDPDFObj_1a9a6ec6dbf5ea5442695822d11b6b2f3b}
+#### `public virtual `[`RDPDFObj`](#interfaceRDPDFObj)` * `[`dictGetItemByTag:`](#interfaceRDPDFObj_1a9a6ec6dbf5ea5442695822d11b6b2f3b)`(NSString * tag)` {#interfaceRDPDFObj_1a9a6ec6dbf5ea5442695822d11b6b2f3b}
 
 get item of dictionary or stream by tag
 
@@ -213,7 +213,7 @@ get item of dictionary or stream by tag
 #### Returns
 PDF object data.
 
-#### `public virtual void `[`dictSetItem:`](RDPDFObj#interfaceRDPDFObj_1aee4c789849dfc994a72028fa0392666b)`(NSString * tag)` {#interfaceRDPDFObj_1aee4c789849dfc994a72028fa0392666b}
+#### `public virtual void `[`dictSetItem:`](#interfaceRDPDFObj_1aee4c789849dfc994a72028fa0392666b)`(NSString * tag)` {#interfaceRDPDFObj_1aee4c789849dfc994a72028fa0392666b}
 
 set empty object to item by tag.
 
@@ -221,23 +221,23 @@ u can use DictGetItem(key) to get object, after DictSetItem.
 #### Parameters
 * `tag` name same as dictGetItemTag
 
-#### `public virtual void `[`dictRemoveItem:`](RDPDFObj#interfaceRDPDFObj_1abee68c3855da20034fa19ebf53fdf702)`(NSString * tag)` {#interfaceRDPDFObj_1abee68c3855da20034fa19ebf53fdf702}
+#### `public virtual void `[`dictRemoveItem:`](#interfaceRDPDFObj_1abee68c3855da20034fa19ebf53fdf702)`(NSString * tag)` {#interfaceRDPDFObj_1abee68c3855da20034fa19ebf53fdf702}
 
 remove item by tag
 
 #### Parameters
 * `tag` tag of item, same as dictGetItemTag
 
-#### `public virtual void `[`setArray`](RDPDFObj#interfaceRDPDFObj_1a979f89754d2888af362cfd9df0b56c05)`()` {#interfaceRDPDFObj_1a979f89754d2888af362cfd9df0b56c05}
+#### `public virtual void `[`setArray`](#interfaceRDPDFObj_1a979f89754d2888af362cfd9df0b56c05)`()` {#interfaceRDPDFObj_1a979f89754d2888af362cfd9df0b56c05}
 
-#### `public virtual int `[`arrayGetItemCount`](RDPDFObj#interfaceRDPDFObj_1a7e576c9835f7648a7cb7cd2b7f4577fb)`()` {#interfaceRDPDFObj_1a7e576c9835f7648a7cb7cd2b7f4577fb}
+#### `public virtual int `[`arrayGetItemCount`](#interfaceRDPDFObj_1a7e576c9835f7648a7cb7cd2b7f4577fb)`()` {#interfaceRDPDFObj_1a7e576c9835f7648a7cb7cd2b7f4577fb}
 
 get item count of array
 
 #### Returns
 count.
 
-#### `public virtual `[`RDPDFObj`](RDPDFObj)` * `[`arrayGetItem:`](RDPDFObj#interfaceRDPDFObj_1acace3a5ee49444224f439605429df2be)`(int index)` {#interfaceRDPDFObj_1acace3a5ee49444224f439605429df2be}
+#### `public virtual `[`RDPDFObj`](#interfaceRDPDFObj)` * `[`arrayGetItem:`](#interfaceRDPDFObj_1acace3a5ee49444224f439605429df2be)`(int index)` {#interfaceRDPDFObj_1acace3a5ee49444224f439605429df2be}
 
 get item of array by index.
 
@@ -247,13 +247,13 @@ get item of array by index.
 #### Returns
 PDF object data.
 
-#### `public virtual void `[`arrayAppendItem`](RDPDFObj#interfaceRDPDFObj_1a7ddeaffa3c87f3b8c76fc35505f0b934)`()` {#interfaceRDPDFObj_1a7ddeaffa3c87f3b8c76fc35505f0b934}
+#### `public virtual void `[`arrayAppendItem`](#interfaceRDPDFObj_1a7ddeaffa3c87f3b8c76fc35505f0b934)`()` {#interfaceRDPDFObj_1a7ddeaffa3c87f3b8c76fc35505f0b934}
 
 add an empty object to tail of array.
 
-you can use arrayGetItem([arrayGetItemCount](RDPDFObj#interfaceRDPDFObj_1a7e576c9835f7648a7cb7cd2b7f4577fb) - 1) to get Object after [arrayAppendItem](RDPDFObj#interfaceRDPDFObj_1a7ddeaffa3c87f3b8c76fc35505f0b934)
+you can use arrayGetItem([arrayGetItemCount](#interfaceRDPDFObj_1a7e576c9835f7648a7cb7cd2b7f4577fb) - 1) to get Object after [arrayAppendItem](#interfaceRDPDFObj_1a7ddeaffa3c87f3b8c76fc35505f0b934)
 
-#### `public virtual void `[`arrayInsertItem:`](RDPDFObj#interfaceRDPDFObj_1afd475e69bf61bc4ea4c13801f6e132e8)`(int index)` {#interfaceRDPDFObj_1afd475e69bf61bc4ea4c13801f6e132e8}
+#### `public virtual void `[`arrayInsertItem:`](#interfaceRDPDFObj_1afd475e69bf61bc4ea4c13801f6e132e8)`(int index)` {#interfaceRDPDFObj_1afd475e69bf61bc4ea4c13801f6e132e8}
 
 insert an empty object to array by position.
 
@@ -261,16 +261,16 @@ you can use arrayGetItem(index) to get Object after arrayInsertItem()
 #### Parameters
 * `index` 0 based index
 
-#### `public virtual void `[`arrayRemoveItem:`](RDPDFObj#interfaceRDPDFObj_1a169547675924e066700e4908eaadad0c)`(int index)` {#interfaceRDPDFObj_1a169547675924e066700e4908eaadad0c}
+#### `public virtual void `[`arrayRemoveItem:`](#interfaceRDPDFObj_1a169547675924e066700e4908eaadad0c)`(int index)` {#interfaceRDPDFObj_1a169547675924e066700e4908eaadad0c}
 
 remove an item from array
 
 #### Parameters
 * `index` 0 based index.
 
-#### `public virtual void `[`arrayClear`](RDPDFObj#interfaceRDPDFObj_1a134292392fb349a5c81f43d8fd14d653)`()` {#interfaceRDPDFObj_1a134292392fb349a5c81f43d8fd14d653}
+#### `public virtual void `[`arrayClear`](#interfaceRDPDFObj_1a134292392fb349a5c81f43d8fd14d653)`()` {#interfaceRDPDFObj_1a134292392fb349a5c81f43d8fd14d653}
 
 remove all items from array.
 
-#### `protected ``PDF_OBJ`` `[`m_obj`](RDPDFObj#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737) {#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737}
+#### `protected ``PDF_OBJ`` `[`m_obj`](#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737) {#interfaceRDPDFObj_1ae3c41005b62ae9d47b97b31c8e9b6737}
 

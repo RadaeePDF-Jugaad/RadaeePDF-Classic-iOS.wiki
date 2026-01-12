@@ -9,20 +9,20 @@ class RDPDFInk
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} ``PDF_INK`` `[`handle`](RDPDFInk#interfaceRDPDFInk_1a5d1932d51a280dbfdb37910506d1842e) | 
-`public virtual id `[`init:line_width:`](RDPDFInk#interfaceRDPDFInk_1a66798cad203174408729ff9256cd9ade)`(float,int color)` | create an ink object.
-`public virtual void `[`onDown:x:`](RDPDFInk#interfaceRDPDFInk_1a547ac8a47a26316bb1da5c97ad6c87a4)`(float,float y)` | invoked when touch down.
-`public virtual void `[`onMove:x:`](RDPDFInk#interfaceRDPDFInk_1a93aa658000002c28a0aa4e93e4584075)`(float,float y)` | invoked when moving.
-`public virtual void `[`onUp:x:`](RDPDFInk#interfaceRDPDFInk_1ad5bf14b78ef6a5a3f0c2dc8e45c7b87d)`(float,float y)` | invoked when touch up.
-`public virtual int `[`nodesCount`](RDPDFInk#interfaceRDPDFInk_1a67e972599881455b9ffa658eb1f9c8ac)`()` | get node count for ink.
-`public virtual int `[`node:index:`](RDPDFInk#interfaceRDPDFInk_1a89fed55e39b0e7799ec7f0e0f365562e)`(int,`[`PDF_POINT`](PDF_POINT)` * pt)` | get each node, by index example: [PDF_POINT](PDF_POINT) pt; int node_type = [[RDPDFInk](RDPDFInk) node:index:&pt];
-`protected ``PDF_INK`` `[`m_handle`](RDPDFInk#interfaceRDPDFInk_1ae048bfce7f942a3498599a0bba5edc0e) | 
+`{property} ``PDF_INK`` `[`handle`](#interfaceRDPDFInk_1a5d1932d51a280dbfdb37910506d1842e) | 
+`public virtual id `[`init:line_width:`](#interfaceRDPDFInk_1a66798cad203174408729ff9256cd9ade)`(float,int color)` | create an ink object.
+`public virtual void `[`onDown:x:`](#interfaceRDPDFInk_1a547ac8a47a26316bb1da5c97ad6c87a4)`(float,float y)` | invoked when touch down.
+`public virtual void `[`onMove:x:`](#interfaceRDPDFInk_1a93aa658000002c28a0aa4e93e4584075)`(float,float y)` | invoked when moving.
+`public virtual void `[`onUp:x:`](#interfaceRDPDFInk_1ad5bf14b78ef6a5a3f0c2dc8e45c7b87d)`(float,float y)` | invoked when touch up.
+`public virtual int `[`nodesCount`](#interfaceRDPDFInk_1a67e972599881455b9ffa658eb1f9c8ac)`()` | get node count for ink.
+`public virtual int `[`node:index:`](#interfaceRDPDFInk_1a89fed55e39b0e7799ec7f0e0f365562e)`(int,`[`PDF_POINT`](PDF_POINT)` * pt)` | get each node, by index example: [PDF_POINT](PDF_POINT) pt; int node_type = [[RDPDFInk](#interfaceRDPDFInk) node:index:&pt];
+`protected ``PDF_INK`` `[`m_handle`](#interfaceRDPDFInk_1ae048bfce7f942a3498599a0bba5edc0e) | 
 
 ## Members
 
-#### `{property} ``PDF_INK`` `[`handle`](RDPDFInk#interfaceRDPDFInk_1a5d1932d51a280dbfdb37910506d1842e) {#interfaceRDPDFInk_1a5d1932d51a280dbfdb37910506d1842e}
+#### `{property} ``PDF_INK`` `[`handle`](#interfaceRDPDFInk_1a5d1932d51a280dbfdb37910506d1842e) {#interfaceRDPDFInk_1a5d1932d51a280dbfdb37910506d1842e}
 
-#### `public virtual id `[`init:line_width:`](RDPDFInk#interfaceRDPDFInk_1a66798cad203174408729ff9256cd9ade)`(float,int color)` {#interfaceRDPDFInk_1a66798cad203174408729ff9256cd9ade}
+#### `public virtual id `[`init:line_width:`](#interfaceRDPDFInk_1a66798cad203174408729ff9256cd9ade)`(float,int color)` {#interfaceRDPDFInk_1a66798cad203174408729ff9256cd9ade}
 
 create an ink object.
 
@@ -31,36 +31,36 @@ create an ink object.
 
 * `color` ink color in format: 0xAARRGGBB, AA is alpha, RR is Red, GG is Green, BB is Blue.
 
-#### `public virtual void `[`onDown:x:`](RDPDFInk#interfaceRDPDFInk_1a547ac8a47a26316bb1da5c97ad6c87a4)`(float,float y)` {#interfaceRDPDFInk_1a547ac8a47a26316bb1da5c97ad6c87a4}
+#### `public virtual void `[`onDown:x:`](#interfaceRDPDFInk_1a547ac8a47a26316bb1da5c97ad6c87a4)`(float,float y)` {#interfaceRDPDFInk_1a547ac8a47a26316bb1da5c97ad6c87a4}
 
 invoked when touch down.
 
-#### `public virtual void `[`onMove:x:`](RDPDFInk#interfaceRDPDFInk_1a93aa658000002c28a0aa4e93e4584075)`(float,float y)` {#interfaceRDPDFInk_1a93aa658000002c28a0aa4e93e4584075}
+#### `public virtual void `[`onMove:x:`](#interfaceRDPDFInk_1a93aa658000002c28a0aa4e93e4584075)`(float,float y)` {#interfaceRDPDFInk_1a93aa658000002c28a0aa4e93e4584075}
 
 invoked when moving.
 
-#### `public virtual void `[`onUp:x:`](RDPDFInk#interfaceRDPDFInk_1ad5bf14b78ef6a5a3f0c2dc8e45c7b87d)`(float,float y)` {#interfaceRDPDFInk_1ad5bf14b78ef6a5a3f0c2dc8e45c7b87d}
+#### `public virtual void `[`onUp:x:`](#interfaceRDPDFInk_1ad5bf14b78ef6a5a3f0c2dc8e45c7b87d)`(float,float y)` {#interfaceRDPDFInk_1ad5bf14b78ef6a5a3f0c2dc8e45c7b87d}
 
 invoked when touch up.
 
-#### `public virtual int `[`nodesCount`](RDPDFInk#interfaceRDPDFInk_1a67e972599881455b9ffa658eb1f9c8ac)`()` {#interfaceRDPDFInk_1a67e972599881455b9ffa658eb1f9c8ac}
+#### `public virtual int `[`nodesCount`](#interfaceRDPDFInk_1a67e972599881455b9ffa658eb1f9c8ac)`()` {#interfaceRDPDFInk_1a67e972599881455b9ffa658eb1f9c8ac}
 
 get node count for ink.
 
 #### Returns
 nodes count
 
-#### `public virtual int `[`node:index:`](RDPDFInk#interfaceRDPDFInk_1a89fed55e39b0e7799ec7f0e0f365562e)`(int,`[`PDF_POINT`](PDF_POINT)` * pt)` {#interfaceRDPDFInk_1a89fed55e39b0e7799ec7f0e0f365562e}
+#### `public virtual int `[`node:index:`](#interfaceRDPDFInk_1a89fed55e39b0e7799ec7f0e0f365562e)`(int,`[`PDF_POINT`](PDF_POINT)` * pt)` {#interfaceRDPDFInk_1a89fed55e39b0e7799ec7f0e0f365562e}
 
-get each node, by index example: [PDF_POINT](PDF_POINT) pt; int node_type = [[RDPDFInk](RDPDFInk) node:index:&pt];
+get each node, by index example: [PDF_POINT](PDF_POINT) pt; int node_type = [[RDPDFInk](#interfaceRDPDFInk) node:index:&pt];
 
 #### Parameters
-* `index` range [0, [nodesCount](RDPDFInk#interfaceRDPDFInk_1a67e972599881455b9ffa658eb1f9c8ac) - 1] 
+* `index` range [0, [nodesCount](#interfaceRDPDFInk_1a67e972599881455b9ffa658eb1f9c8ac) - 1] 
 
 * `pt` an output value.
 
 #### Returns
 node type: 0: move to 1: line to 2: quad to, index, index + 1 are points for this operation. 3: curve to, index, index + 1, index + 2 are points for this operation. 4: close operation
 
-#### `protected ``PDF_INK`` `[`m_handle`](RDPDFInk#interfaceRDPDFInk_1ae048bfce7f942a3498599a0bba5edc0e) {#interfaceRDPDFInk_1ae048bfce7f942a3498599a0bba5edc0e}
+#### `protected ``PDF_INK`` `[`m_handle`](#interfaceRDPDFInk_1ae048bfce7f942a3498599a0bba5edc0e) {#interfaceRDPDFInk_1ae048bfce7f942a3498599a0bba5edc0e}
 

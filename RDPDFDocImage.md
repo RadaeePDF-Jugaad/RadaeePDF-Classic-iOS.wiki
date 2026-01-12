@@ -9,16 +9,16 @@ class RDPDFDocImage
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} ``PDF_DOC_IMAGE`` `[`handle`](RDPDFDocImage#interfaceRDPDFDocImage_1a4483f784134c157c7fce9936056906a5) | 
-`public virtual id `[`init:doc:`](RDPDFDocImage#interfaceRDPDFDocImage_1ac5ef43c45d6ae4e8a406e4e827abb773)`(``PDF_DOC``,``PDF_DOC_IMAGE`` handle)` | create an Image object.
-`protected ``PDF_DOC_IMAGE`` `[`m_handle`](RDPDFDocImage#interfaceRDPDFDocImage_1ad6c637682c2666ac38cc39820890505a) | 
-`protected ``PDF_DOC`` `[`m_doc`](RDPDFDocImage#interfaceRDPDFDocImage_1ae0696bb48d496f20a37ad105c422802d) | 
+`{property} ``PDF_DOC_IMAGE`` `[`handle`](#interfaceRDPDFDocImage_1a4483f784134c157c7fce9936056906a5) | 
+`public virtual id `[`init:doc:`](#interfaceRDPDFDocImage_1ac5ef43c45d6ae4e8a406e4e827abb773)`(``PDF_DOC``,``PDF_DOC_IMAGE`` handle)` | create an Image object.
+`protected ``PDF_DOC_IMAGE`` `[`m_handle`](#interfaceRDPDFDocImage_1ad6c637682c2666ac38cc39820890505a) | 
+`protected ``PDF_DOC`` `[`m_doc`](#interfaceRDPDFDocImage_1ae0696bb48d496f20a37ad105c422802d) | 
 
 ## Members
 
-#### `{property} ``PDF_DOC_IMAGE`` `[`handle`](RDPDFDocImage#interfaceRDPDFDocImage_1a4483f784134c157c7fce9936056906a5) {#interfaceRDPDFDocImage_1a4483f784134c157c7fce9936056906a5}
+#### `{property} ``PDF_DOC_IMAGE`` `[`handle`](#interfaceRDPDFDocImage_1a4483f784134c157c7fce9936056906a5) {#interfaceRDPDFDocImage_1a4483f784134c157c7fce9936056906a5}
 
-#### `public virtual id `[`init:doc:`](RDPDFDocImage#interfaceRDPDFDocImage_1ac5ef43c45d6ae4e8a406e4e827abb773)`(``PDF_DOC``,``PDF_DOC_IMAGE`` handle)` {#interfaceRDPDFDocImage_1ac5ef43c45d6ae4e8a406e4e827abb773}
+#### `public virtual id `[`init:doc:`](#interfaceRDPDFDocImage_1ac5ef43c45d6ae4e8a406e4e827abb773)`(``PDF_DOC``,``PDF_DOC_IMAGE`` handle)` {#interfaceRDPDFDocImage_1ac5ef43c45d6ae4e8a406e4e827abb773}
 
 create an Image object.
 
@@ -29,7 +29,7 @@ this method is not supplied for developers, but invoked inner.
 
 * `handle` IMAGE handle.
 
-#### `protected ``PDF_DOC_IMAGE`` `[`m_handle`](RDPDFDocImage#interfaceRDPDFDocImage_1ad6c637682c2666ac38cc39820890505a) {#interfaceRDPDFDocImage_1ad6c637682c2666ac38cc39820890505a}
+#### `protected ``PDF_DOC_IMAGE`` `[`m_handle`](#interfaceRDPDFDocImage_1ad6c637682c2666ac38cc39820890505a) {#interfaceRDPDFDocImage_1ad6c637682c2666ac38cc39820890505a}
 
-#### `protected ``PDF_DOC`` `[`m_doc`](RDPDFDocImage#interfaceRDPDFDocImage_1ae0696bb48d496f20a37ad105c422802d) {#interfaceRDPDFDocImage_1ae0696bb48d496f20a37ad105c422802d}
+#### `protected ``PDF_DOC`` `[`m_doc`](#interfaceRDPDFDocImage_1ae0696bb48d496f20a37ad105c422802d) {#interfaceRDPDFDocImage_1ae0696bb48d496f20a37ad105c422802d}
 

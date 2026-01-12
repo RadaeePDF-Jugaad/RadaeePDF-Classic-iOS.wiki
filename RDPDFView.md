@@ -9,24 +9,24 @@ class RDPDFView
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public virtual id `[`initWithFrame:`](RDPDFView#interfaceRDPDFView_1a095ba12025291582923e9ae7ba907378)`(CGRect frame)` | 
-`public virtual id `[`initWithCoder:`](RDPDFView#interfaceRDPDFView_1a82e3eb0baba38203776f14f61a5ca954)`(NSCoder * aDecoder)` | 
-`public virtual `[`PDFLayoutView`](PDFLayoutView)` * `[`view`](RDPDFView#interfaceRDPDFView_1acbe6ddb3cbdb2d003915f953dccb1c3a)`()` | 
-`public virtual `[`RDPDFCanvas`](RDPDFCanvas)` * `[`canvas`](RDPDFView#interfaceRDPDFView_1a8dae0a3317faa6026c54e14822cf495b)`()` | 
-`protected `[`PDFLayoutView`](PDFLayoutView)` * `[`m_view`](RDPDFView#interfaceRDPDFView_1a6b8c1aa932fdc066cc85ce1013d11381) | 
-`protected `[`RDPDFCanvas`](RDPDFCanvas)` * `[`m_canvas`](RDPDFView#interfaceRDPDFView_1a008b763d0cb253d910b347d3f2572af8) | 
+`public virtual id `[`initWithFrame:`](#interfaceRDPDFView_1a095ba12025291582923e9ae7ba907378)`(CGRect frame)` | 
+`public virtual id `[`initWithCoder:`](#interfaceRDPDFView_1a82e3eb0baba38203776f14f61a5ca954)`(NSCoder * aDecoder)` | 
+`public virtual `[`PDFLayoutView`](PDFLayoutView)` * `[`view`](#interfaceRDPDFView_1acbe6ddb3cbdb2d003915f953dccb1c3a)`()` | 
+`public virtual `[`RDPDFCanvas`](RDPDFCanvas)` * `[`canvas`](#interfaceRDPDFView_1a8dae0a3317faa6026c54e14822cf495b)`()` | 
+`protected `[`PDFLayoutView`](PDFLayoutView)` * `[`m_view`](#interfaceRDPDFView_1a6b8c1aa932fdc066cc85ce1013d11381) | 
+`protected `[`RDPDFCanvas`](RDPDFCanvas)` * `[`m_canvas`](#interfaceRDPDFView_1a008b763d0cb253d910b347d3f2572af8) | 
 
 ## Members
 
-#### `public virtual id `[`initWithFrame:`](RDPDFView#interfaceRDPDFView_1a095ba12025291582923e9ae7ba907378)`(CGRect frame)` {#interfaceRDPDFView_1a095ba12025291582923e9ae7ba907378}
+#### `public virtual id `[`initWithFrame:`](#interfaceRDPDFView_1a095ba12025291582923e9ae7ba907378)`(CGRect frame)` {#interfaceRDPDFView_1a095ba12025291582923e9ae7ba907378}
 
-#### `public virtual id `[`initWithCoder:`](RDPDFView#interfaceRDPDFView_1a82e3eb0baba38203776f14f61a5ca954)`(NSCoder * aDecoder)` {#interfaceRDPDFView_1a82e3eb0baba38203776f14f61a5ca954}
+#### `public virtual id `[`initWithCoder:`](#interfaceRDPDFView_1a82e3eb0baba38203776f14f61a5ca954)`(NSCoder * aDecoder)` {#interfaceRDPDFView_1a82e3eb0baba38203776f14f61a5ca954}
 
-#### `public virtual `[`PDFLayoutView`](PDFLayoutView)` * `[`view`](RDPDFView#interfaceRDPDFView_1acbe6ddb3cbdb2d003915f953dccb1c3a)`()` {#interfaceRDPDFView_1acbe6ddb3cbdb2d003915f953dccb1c3a}
+#### `public virtual `[`PDFLayoutView`](PDFLayoutView)` * `[`view`](#interfaceRDPDFView_1acbe6ddb3cbdb2d003915f953dccb1c3a)`()` {#interfaceRDPDFView_1acbe6ddb3cbdb2d003915f953dccb1c3a}
 
-#### `public virtual `[`RDPDFCanvas`](RDPDFCanvas)` * `[`canvas`](RDPDFView#interfaceRDPDFView_1a8dae0a3317faa6026c54e14822cf495b)`()` {#interfaceRDPDFView_1a8dae0a3317faa6026c54e14822cf495b}
+#### `public virtual `[`RDPDFCanvas`](RDPDFCanvas)` * `[`canvas`](#interfaceRDPDFView_1a8dae0a3317faa6026c54e14822cf495b)`()` {#interfaceRDPDFView_1a8dae0a3317faa6026c54e14822cf495b}
 
-#### `protected `[`PDFLayoutView`](PDFLayoutView)` * `[`m_view`](RDPDFView#interfaceRDPDFView_1a6b8c1aa932fdc066cc85ce1013d11381) {#interfaceRDPDFView_1a6b8c1aa932fdc066cc85ce1013d11381}
+#### `protected `[`PDFLayoutView`](PDFLayoutView)` * `[`m_view`](#interfaceRDPDFView_1a6b8c1aa932fdc066cc85ce1013d11381) {#interfaceRDPDFView_1a6b8c1aa932fdc066cc85ce1013d11381}
 
-#### `protected `[`RDPDFCanvas`](RDPDFCanvas)` * `[`m_canvas`](RDPDFView#interfaceRDPDFView_1a008b763d0cb253d910b347d3f2572af8) {#interfaceRDPDFView_1a008b763d0cb253d910b347d3f2572af8}
+#### `protected `[`RDPDFCanvas`](RDPDFCanvas)` * `[`m_canvas`](#interfaceRDPDFView_1a008b763d0cb253d910b347d3f2572af8) {#interfaceRDPDFView_1a008b763d0cb253d910b347d3f2572af8}
 

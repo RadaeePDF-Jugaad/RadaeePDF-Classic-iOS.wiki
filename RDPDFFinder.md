@@ -9,15 +9,15 @@ class RDPDFFinder
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public virtual id `[`init:`](RDPDFFinder#interfaceRDPDFFinder_1a5948e3c3e3c5175895f9dfebb7ad3af8)`(``PDF_FINDER`` handle)` | create an finder object.
-`public virtual int `[`count`](RDPDFFinder#interfaceRDPDFFinder_1a185867290cd0136386a7f3b7f097df63)`()` | get found count.
-`public virtual int `[`objsIndex:`](RDPDFFinder#interfaceRDPDFFinder_1aa7919575d937ae96655b81f59a088041)`(int find_index)` | get char index in page, by find index.
-`public virtual int `[`objsEnd:`](RDPDFFinder#interfaceRDPDFFinder_1a3576591e901494e2b132cbb0f6945cf6)`(int find_index)` | get char end index in page, by find index.
-`protected ``PDF_FINDER`` `[`m_handle`](RDPDFFinder#interfaceRDPDFFinder_1a617a948cee75d4bc38fd926a378bbc05) | 
+`public virtual id `[`init:`](#interfaceRDPDFFinder_1a5948e3c3e3c5175895f9dfebb7ad3af8)`(``PDF_FINDER`` handle)` | create an finder object.
+`public virtual int `[`count`](#interfaceRDPDFFinder_1a185867290cd0136386a7f3b7f097df63)`()` | get found count.
+`public virtual int `[`objsIndex:`](#interfaceRDPDFFinder_1aa7919575d937ae96655b81f59a088041)`(int find_index)` | get char index in page, by find index.
+`public virtual int `[`objsEnd:`](#interfaceRDPDFFinder_1a3576591e901494e2b132cbb0f6945cf6)`(int find_index)` | get char end index in page, by find index.
+`protected ``PDF_FINDER`` `[`m_handle`](#interfaceRDPDFFinder_1a617a948cee75d4bc38fd926a378bbc05) | 
 
 ## Members
 
-#### `public virtual id `[`init:`](RDPDFFinder#interfaceRDPDFFinder_1a5948e3c3e3c5175895f9dfebb7ad3af8)`(``PDF_FINDER`` handle)` {#interfaceRDPDFFinder_1a5948e3c3e3c5175895f9dfebb7ad3af8}
+#### `public virtual id `[`init:`](#interfaceRDPDFFinder_1a5948e3c3e3c5175895f9dfebb7ad3af8)`(``PDF_FINDER`` handle)` {#interfaceRDPDFFinder_1a5948e3c3e3c5175895f9dfebb7ad3af8}
 
 create an finder object.
 
@@ -26,25 +26,25 @@ this method is not supplied for developers, but invoked inner.
 #### Parameters
 * `handle` FINDER handle.
 
-#### `public virtual int `[`count`](RDPDFFinder#interfaceRDPDFFinder_1a185867290cd0136386a7f3b7f097df63)`()` {#interfaceRDPDFFinder_1a185867290cd0136386a7f3b7f097df63}
+#### `public virtual int `[`count`](#interfaceRDPDFFinder_1a185867290cd0136386a7f3b7f097df63)`()` {#interfaceRDPDFFinder_1a185867290cd0136386a7f3b7f097df63}
 
 get found count.
 
 #### Returns
 how many times found for special key string.
 
-#### `public virtual int `[`objsIndex:`](RDPDFFinder#interfaceRDPDFFinder_1aa7919575d937ae96655b81f59a088041)`(int find_index)` {#interfaceRDPDFFinder_1aa7919575d937ae96655b81f59a088041}
+#### `public virtual int `[`objsIndex:`](#interfaceRDPDFFinder_1aa7919575d937ae96655b81f59a088041)`(int find_index)` {#interfaceRDPDFFinder_1aa7919575d937ae96655b81f59a088041}
 
 get char index in page, by find index.
 
 to invoke this function, developers should call Page_objsStart before. 
 #### Parameters
-* `find_index` find index, range: [0, [count](RDPDFFinder#interfaceRDPDFFinder_1a185867290cd0136386a7f3b7f097df63) - 1]. 
+* `find_index` find index, range: [0, [count](#interfaceRDPDFFinder_1a185867290cd0136386a7f3b7f097df63) - 1]. 
 
 #### Returns
 char index in page, range: [0, [objsCount (RDPDFPage)](RDPDFPage#interfaceRDPDFPage_1a422bb3db7e4e35dc1bdf933890f568b7) - 1].
 
-#### `public virtual int `[`objsEnd:`](RDPDFFinder#interfaceRDPDFFinder_1a3576591e901494e2b132cbb0f6945cf6)`(int find_index)` {#interfaceRDPDFFinder_1a3576591e901494e2b132cbb0f6945cf6}
+#### `public virtual int `[`objsEnd:`](#interfaceRDPDFFinder_1a3576591e901494e2b132cbb0f6945cf6)`(int find_index)` {#interfaceRDPDFFinder_1a3576591e901494e2b132cbb0f6945cf6}
 
 get char end index in page, by find index.
 
@@ -57,5 +57,5 @@ to invoke this function, developers should call Page_objsStart before.
 #### Returns
 char index in page, range: [0, [objsCount (RDPDFPage)](RDPDFPage#interfaceRDPDFPage_1a422bb3db7e4e35dc1bdf933890f568b7) - 1].
 
-#### `protected ``PDF_FINDER`` `[`m_handle`](RDPDFFinder#interfaceRDPDFFinder_1a617a948cee75d4bc38fd926a378bbc05) {#interfaceRDPDFFinder_1a617a948cee75d4bc38fd926a378bbc05}
+#### `protected ``PDF_FINDER`` `[`m_handle`](#interfaceRDPDFFinder_1a617a948cee75d4bc38fd926a378bbc05) {#interfaceRDPDFFinder_1a617a948cee75d4bc38fd926a378bbc05}
 

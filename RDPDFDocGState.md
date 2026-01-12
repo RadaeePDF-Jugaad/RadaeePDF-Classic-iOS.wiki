@@ -9,20 +9,20 @@ class RDPDFDocGState
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`{property} ``PDF_DOC_GSTATE`` `[`handle`](RDPDFDocGState#interfaceRDPDFDocGState_1a50d7699214a7cd9e07be1efa048d484b) | 
-`public virtual id `[`init:doc:`](RDPDFDocGState#interfaceRDPDFDocGState_1a8b4c2f6b12a264d4c0d0219d2bc14a5f)`(``PDF_DOC``,``PDF_DOC_GSTATE`` handle)` | create an Graphic State object.
-`public virtual bool `[`setStrokeAlpha:`](RDPDFDocGState#interfaceRDPDFDocGState_1a9bbef20bb6523a81e450120308a43312)`(int alpha)` | set alpha value for stroke.
-`public virtual bool `[`setFillAlpha:`](RDPDFDocGState#interfaceRDPDFDocGState_1abd45cd29309c9794fbfd0d75d2393be9)`(int alpha)` | set alpha value for fill.
-`public virtual bool `[`setStrokeDash:dash:dash_cnt:`](RDPDFDocGState#interfaceRDPDFDocGState_1a12d4bb532adc12b0cb8d26c90d249372)`(const float *,int,float phase)` | set dash for stroke operation.
-`public virtual bool `[`setBlendMode:`](RDPDFDocGState#interfaceRDPDFDocGState_1a38788b50e3dfb8386a313c2be52244e2)`(int bmode)` | set blend mode to graphic state.
-`protected ``PDF_DOC_GSTATE`` `[`m_handle`](RDPDFDocGState#interfaceRDPDFDocGState_1ae411875b97b2a5f70dc3e02eab437b58) | 
-`protected ``PDF_DOC`` `[`m_doc`](RDPDFDocGState#interfaceRDPDFDocGState_1a41045badfcb70bd86090cb4009927b6f) | 
+`{property} ``PDF_DOC_GSTATE`` `[`handle`](#interfaceRDPDFDocGState_1a50d7699214a7cd9e07be1efa048d484b) | 
+`public virtual id `[`init:doc:`](#interfaceRDPDFDocGState_1a8b4c2f6b12a264d4c0d0219d2bc14a5f)`(``PDF_DOC``,``PDF_DOC_GSTATE`` handle)` | create an Graphic State object.
+`public virtual bool `[`setStrokeAlpha:`](#interfaceRDPDFDocGState_1a9bbef20bb6523a81e450120308a43312)`(int alpha)` | set alpha value for stroke.
+`public virtual bool `[`setFillAlpha:`](#interfaceRDPDFDocGState_1abd45cd29309c9794fbfd0d75d2393be9)`(int alpha)` | set alpha value for fill.
+`public virtual bool `[`setStrokeDash:dash:dash_cnt:`](#interfaceRDPDFDocGState_1a12d4bb532adc12b0cb8d26c90d249372)`(const float *,int,float phase)` | set dash for stroke operation.
+`public virtual bool `[`setBlendMode:`](#interfaceRDPDFDocGState_1a38788b50e3dfb8386a313c2be52244e2)`(int bmode)` | set blend mode to graphic state.
+`protected ``PDF_DOC_GSTATE`` `[`m_handle`](#interfaceRDPDFDocGState_1ae411875b97b2a5f70dc3e02eab437b58) | 
+`protected ``PDF_DOC`` `[`m_doc`](#interfaceRDPDFDocGState_1a41045badfcb70bd86090cb4009927b6f) | 
 
 ## Members
 
-#### `{property} ``PDF_DOC_GSTATE`` `[`handle`](RDPDFDocGState#interfaceRDPDFDocGState_1a50d7699214a7cd9e07be1efa048d484b) {#interfaceRDPDFDocGState_1a50d7699214a7cd9e07be1efa048d484b}
+#### `{property} ``PDF_DOC_GSTATE`` `[`handle`](#interfaceRDPDFDocGState_1a50d7699214a7cd9e07be1efa048d484b) {#interfaceRDPDFDocGState_1a50d7699214a7cd9e07be1efa048d484b}
 
-#### `public virtual id `[`init:doc:`](RDPDFDocGState#interfaceRDPDFDocGState_1a8b4c2f6b12a264d4c0d0219d2bc14a5f)`(``PDF_DOC``,``PDF_DOC_GSTATE`` handle)` {#interfaceRDPDFDocGState_1a8b4c2f6b12a264d4c0d0219d2bc14a5f}
+#### `public virtual id `[`init:doc:`](#interfaceRDPDFDocGState_1a8b4c2f6b12a264d4c0d0219d2bc14a5f)`(``PDF_DOC``,``PDF_DOC_GSTATE`` handle)` {#interfaceRDPDFDocGState_1a8b4c2f6b12a264d4c0d0219d2bc14a5f}
 
 create an Graphic State object.
 
@@ -33,7 +33,7 @@ this method is not supplied for developers, but invoked inner.
 
 * `handle` GState handle.
 
-#### `public virtual bool `[`setStrokeAlpha:`](RDPDFDocGState#interfaceRDPDFDocGState_1a9bbef20bb6523a81e450120308a43312)`(int alpha)` {#interfaceRDPDFDocGState_1a9bbef20bb6523a81e450120308a43312}
+#### `public virtual bool `[`setStrokeAlpha:`](#interfaceRDPDFDocGState_1a9bbef20bb6523a81e450120308a43312)`(int alpha)` {#interfaceRDPDFDocGState_1a9bbef20bb6523a81e450120308a43312}
 
 set alpha value for stroke.
 
@@ -43,7 +43,7 @@ set alpha value for stroke.
 #### Returns
 true or false.
 
-#### `public virtual bool `[`setFillAlpha:`](RDPDFDocGState#interfaceRDPDFDocGState_1abd45cd29309c9794fbfd0d75d2393be9)`(int alpha)` {#interfaceRDPDFDocGState_1abd45cd29309c9794fbfd0d75d2393be9}
+#### `public virtual bool `[`setFillAlpha:`](#interfaceRDPDFDocGState_1abd45cd29309c9794fbfd0d75d2393be9)`(int alpha)` {#interfaceRDPDFDocGState_1abd45cd29309c9794fbfd0d75d2393be9}
 
 set alpha value for fill.
 
@@ -53,7 +53,7 @@ set alpha value for fill.
 #### Returns
 true or false.
 
-#### `public virtual bool `[`setStrokeDash:dash:dash_cnt:`](RDPDFDocGState#interfaceRDPDFDocGState_1a12d4bb532adc12b0cb8d26c90d249372)`(const float *,int,float phase)` {#interfaceRDPDFDocGState_1a12d4bb532adc12b0cb8d26c90d249372}
+#### `public virtual bool `[`setStrokeDash:dash:dash_cnt:`](#interfaceRDPDFDocGState_1a12d4bb532adc12b0cb8d26c90d249372)`(const float *,int,float phase)` {#interfaceRDPDFDocGState_1a12d4bb532adc12b0cb8d26c90d249372}
 
 set dash for stroke operation.
 
@@ -67,7 +67,7 @@ set dash for stroke operation.
 #### Returns
 true or false. eaxmple: [2, 1], 0 means 2 on, 1 off, 2 on, 1 off, … [2, 1], 0.5 means 1.5 on, 1 off, 2 on 1 off, … for more details, plz see PDF-Reference 1.7 (4.3.2) Line Dash Pattern.
 
-#### `public virtual bool `[`setBlendMode:`](RDPDFDocGState#interfaceRDPDFDocGState_1a38788b50e3dfb8386a313c2be52244e2)`(int bmode)` {#interfaceRDPDFDocGState_1a38788b50e3dfb8386a313c2be52244e2}
+#### `public virtual bool `[`setBlendMode:`](#interfaceRDPDFDocGState_1a38788b50e3dfb8386a313c2be52244e2)`(int bmode)` {#interfaceRDPDFDocGState_1a38788b50e3dfb8386a313c2be52244e2}
 
 set blend mode to graphic state.
 
@@ -77,7 +77,7 @@ set blend mode to graphic state.
 #### Returns
 true or false.
 
-#### `protected ``PDF_DOC_GSTATE`` `[`m_handle`](RDPDFDocGState#interfaceRDPDFDocGState_1ae411875b97b2a5f70dc3e02eab437b58) {#interfaceRDPDFDocGState_1ae411875b97b2a5f70dc3e02eab437b58}
+#### `protected ``PDF_DOC_GSTATE`` `[`m_handle`](#interfaceRDPDFDocGState_1ae411875b97b2a5f70dc3e02eab437b58) {#interfaceRDPDFDocGState_1ae411875b97b2a5f70dc3e02eab437b58}
 
-#### `protected ``PDF_DOC`` `[`m_doc`](RDPDFDocGState#interfaceRDPDFDocGState_1a41045badfcb70bd86090cb4009927b6f) {#interfaceRDPDFDocGState_1a41045badfcb70bd86090cb4009927b6f}
+#### `protected ``PDF_DOC`` `[`m_doc`](#interfaceRDPDFDocGState_1a41045badfcb70bd86090cb4009927b6f) {#interfaceRDPDFDocGState_1a41045badfcb70bd86090cb4009927b6f}
 
